@@ -58,12 +58,25 @@ def _unwrap_error(exc: BaseException) -> str:
 
 def _generate_content_sync(api_key: str, model: str, contents, config):
     """
-    Synchronous Gemini call executed in a worker thread via asyncio.to_thread.
-    This avoids the Windows Python 3.13 ProactorEventLoop + SSL access violation.
+    Synchronous Gemini call executed in a worker thread.
+    Uses a 5-minute timeout and automatic retries for 504 DEADLINE_EXCEEDED.
     """
+    retry_options = types.HttpRetryOptions(
+        initial_delay=2.0,      # Wait 2 seconds before the first retry
+        attempts=5,             # Retry up to 5 times
+        exp_base=2,             # Exponential backoff: 2s, 4s, 8s, 16s...
+        max_delay=60.0,         # Cap the delay at 60 seconds
+        http_status_codes=[429, 500, 502, 503, 504],  # Retry on these errors
+    )
+
+    http_options = types.HttpOptions(
+        timeout=300000,         # 5 minutes in milliseconds
+        retry_options=retry_options,
+    )
+
     client = genai.Client(
         api_key=api_key,
-        http_options=types.HttpOptions(timeout=60000),
+        http_options=http_options,
     )
     return client.models.generate_content(
         model=model,
