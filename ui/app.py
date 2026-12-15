@@ -15,12 +15,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-sys.path.append(
-    os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-)
-
-# Bridge Streamlit Cloud secrets into environment variables
-# (must happen BEFORE importing the agent, because ui_agent initializes the Gemini client at import time)
+# Bridge Streamlit Cloud secrets -> environment variables BEFORE importing agent
 try:
     if "GEMINI_API_KEY" in st.secrets:
         os.environ["GEMINI_API_KEY"] = st.secrets["GEMINI_API_KEY"]
@@ -29,6 +24,9 @@ try:
 except Exception:
     pass
 
+sys.path.append(
+    os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+)
 
 from agent.ui_agent import run_agent_for_ui
 
@@ -147,11 +145,12 @@ h1, h2, h3 { letter-spacing: -0.5px; }
 }
 
 /* FIX BOTTOM CHAT BACKGROUND */
-[data-testid="stBottom"] > div {
+[data-testid="stBottom"],
+[data-testid="stBottom"] > div,
+[data-testid="stBottomBlockContainer"] {
     background-color: #0B1120 !important;
 }
 [data-testid="stBottomBlockContainer"] {
-    background-color: #0B1120 !important;
     padding-bottom: 20px;
 }
 
@@ -231,12 +230,6 @@ h1, h2, h3 { letter-spacing: -0.5px; }
 }
 
 /* Force dark chat input area on all themes */
-[data-testid="stBottom"],
-[data-testid="stBottom"] > div,
-[data-testid="stBottomBlockContainer"] {
-    background-color: #0B1120 !important;
-}
-
 [data-testid="stChatInput"],
 [data-testid="stChatInput"] > div,
 [data-testid="stChatInput"] textarea,
@@ -247,21 +240,15 @@ h1, h2, h3 { letter-spacing: -0.5px; }
     border-color: #334155 !important;
 }
 
+[data-testid="stChatInput"] textarea {
+    color: #F8FAFC !important;
+}
+
 /* Style the Trace popover button consistently */
 div[data-testid="stPopover"] button {
     background-color: #1E293B !important;
     color: #E2E8F0 !important;
     border: 1px solid #334155 !important;
-}
-
-[data-testid="stChatInput"] {
-    background: #111C2D;
-    border: 1px solid #334155;
-    border-radius: 13px;
-}
-
-[data-testid="stChatInput"] textarea {
-    color: #F8FAFC !important;
 }
 
 /* EXECUTION TRACE */
@@ -343,10 +330,8 @@ def render_execution_trace(logs):
         return
 
     st.markdown(
-        """
-    <div class="trace-container" style="margin-top: 0; padding: 10px;">
-        <div class="trace-heading" style="margin-bottom: 5px;">⚡ TRACE</div>
-    """,
+        "<div class='trace-container' style='margin-top:0; padding:10px;'>"
+        "<div class='trace-heading' style='margin-bottom:5px;'>⚡ TRACE</div>",
         unsafe_allow_html=True,
     )
 
@@ -354,11 +339,9 @@ def render_execution_trace(logs):
         log_text = html.escape(str(log))
         style = classify_log(log)
         st.markdown(
-            f"""
-            <div class="trace-entry {style}">
-                <span style="color:#64748B;">[{index:02d}]</span> {log_text}
-            </div>
-            """,
+            f"<div class='trace-entry {style}'>"
+            f"<span style='color:#64748B;'>[{index:02d}]</span> {log_text}"
+            f"</div>",
             unsafe_allow_html=True,
         )
     st.markdown("</div>", unsafe_allow_html=True)
@@ -369,16 +352,13 @@ def run_async_agent(prompt, history=None):
 
 
 def render_user_message(text):
-    safe_text = html.escape(str(text))
+    """Single-line HTML string to prevent Markdown code-block parsing on long text."""
+    safe_text = html.escape(str(text)).replace("\n", "<br>")
     st.markdown(
-        f"""
-        <div style="display: flex; justify-content: flex-end; margin-bottom: 25px; align-items: flex-start;">
-            <div style="background: #1E293B; border: 1px solid #3B82F6; border-radius: 15px 15px 0 15px; padding: 15px 20px; color: #E2E8F0; max-width: 75%; font-size: 15px;">
-                {safe_text}
-            </div>
-            <div style="margin-left: 15px; margin-top: 2px; font-size: 24px;">👤</div>
-        </div>
-        """,
+        f"<div style='display:flex; justify-content:flex-end; margin-bottom:25px; align-items:flex-start;'>"
+        f"<div style='background:#1E293B; border:1px solid #3B82F6; border-radius:15px 15px 0 15px; padding:15px 20px; color:#E2E8F0; max-width:75%; font-size:15px; line-height:1.6;'>{safe_text}</div>"
+        f"<div style='margin-left:15px; margin-top:2px; font-size:24px;'>👤</div>"
+        f"</div>",
         unsafe_allow_html=True,
     )
 
@@ -532,6 +512,10 @@ for message in st.session_state.messages:
             else:
                 st.markdown(message["content"])
 
+            if message.get("error"):
+                with st.expander("Technical error details"):
+                    st.code(message["error"])
+
 
 # ============================================================
 # 9. CHAT INPUT
@@ -546,7 +530,6 @@ user_input = st.chat_input(
 # ============================================================
 
 if user_input:
-    # Keep previous messages for context
     previous_messages = list(st.session_state.messages)
 
     st.session_state.messages.append({"role": "user", "content": user_input})
@@ -574,19 +557,20 @@ if user_input:
                 }
             )
             st.session_state.total_queries += 1
+            st.rerun()
 
         except Exception as e:
             error_message = str(e)
+            print("AGENT ERROR:", error_message)
             st.error(
                 "BidPilot encountered an execution error. Please check the agent connection and try again."
             )
-            with st.expander("Technical error details"):
+            with st.expander("Technical error details", expanded=True):
                 st.code(error_message)
             st.session_state.messages.append(
                 {
                     "role": "assistant",
                     "content": "I encountered an error while processing your request.",
+                    "error": error_message,
                 }
             )
-
-    st.rerun()

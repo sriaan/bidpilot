@@ -1,5 +1,5 @@
-import sys
 import os
+import sys
 from contextlib import AsyncExitStack
 from dotenv import load_dotenv
 from google import genai
@@ -11,16 +11,26 @@ load_dotenv()
 
 client = genai.Client(
     api_key=os.environ.get("GEMINI_API_KEY"),
-    http_options=types.HttpOptions(timeout=45000),
+    http_options=types.HttpOptions(timeout=60000),
 )
 
 # 5 MCP Servers / 8 Tools
 SERVER_CONFIGS = {
-    "pricing": StdioServerParameters(command=sys.executable, args=["mcp_servers/pricing_server.py"]),
-    "crm": StdioServerParameters(command=sys.executable, args=["mcp_servers/crm_server.py"]),
-    "knowledge": StdioServerParameters(command=sys.executable, args=["mcp_servers/knowledge_server.py"]),
-    "operations": StdioServerParameters(command=sys.executable, args=["mcp_servers/operations_server.py"]),
-    "market_data": StdioServerParameters(command=sys.executable, args=["mcp_servers/market_data_server.py"]),
+    "pricing": StdioServerParameters(
+        command=sys.executable, args=["mcp_servers/pricing_server.py"]
+    ),
+    "crm": StdioServerParameters(
+        command=sys.executable, args=["mcp_servers/crm_server.py"]
+    ),
+    "knowledge": StdioServerParameters(
+        command=sys.executable, args=["mcp_servers/knowledge_server.py"]
+    ),
+    "operations": StdioServerParameters(
+        command=sys.executable, args=["mcp_servers/operations_server.py"]
+    ),
+    "market_data": StdioServerParameters(
+        command=sys.executable, args=["mcp_servers/market_data_server.py"]
+    ),
 }
 
 
@@ -95,17 +105,17 @@ CRITICAL GUARDRAILS:
                 ),
             ]
 
-            # Add prior conversation context if provided
+            # Add sanitized prior conversation history
             if history:
                 for msg in history:
-                    if not msg.get("content"):
+                    content = str(msg.get("content", "")).strip()
+                    if not content:
+                        continue
+                    if "I encountered an error" in content:
                         continue
                     role = "user" if msg.get("role") == "user" else "model"
                     chat_history.append(
-                        types.Content(
-                            role=role,
-                            parts=[types.Part(text=str(msg["content"]))],
-                        )
+                        types.Content(role=role, parts=[types.Part(text=content)])
                     )
 
             chat_history.append(
@@ -120,8 +130,15 @@ CRITICAL GUARDRAILS:
                 config=types.GenerateContentConfig(tools=gemini_tools),
             )
 
-            while response.function_calls:
+            # Agentic loop with max iterations safety
+            max_iterations = 10
+            iteration = 0
+
+            while response.function_calls and iteration < max_iterations:
+                iteration += 1
                 chat_history.append(response.candidates[0].content)
+
+                function_response_parts = []
 
                 for tool_call in response.function_calls:
                     tool_name = tool_call.name
@@ -143,24 +160,30 @@ CRITICAL GUARDRAILS:
                                     f"✅ Tool returned: {tool_result[:250]}..."
                                 )
                                 break
-                        except Exception:
+                        except Exception as exc:
+                            logs.append(f"⚠️ Tool error ({tool_name}): {exc}")
                             continue
 
-                    if tool_result:
-                        chat_history.append(
-                            types.Content(
-                                role="user",
-                                parts=[
-                                    types.Part.from_function_response(
-                                        name=tool_name,
-                                        response={"result": tool_result},
-                                    )
-                                ],
+                    if tool_result is not None:
+                        function_response_parts.append(
+                            types.Part.from_function_response(
+                                name=tool_name,
+                                response={"result": tool_result},
                             )
                         )
                     else:
                         logs.append(f"⚠️ Tool '{tool_name}' not found.")
-                        return logs, "Error: Tool not found."
+                        function_response_parts.append(
+                            types.Part.from_function_response(
+                                name=tool_name,
+                                response={"result": f"Tool '{tool_name}' was not found or failed."},
+                            )
+                        )
+
+                # CRITICAL: All function responses from ONE turn go into ONE user Content
+                chat_history.append(
+                    types.Content(role="user", parts=function_response_parts)
+                )
 
                 logs.append("🔄 Synthesizing final answer...")
                 response = client.models.generate_content(
