@@ -221,6 +221,39 @@ h1, h2, h3 { letter-spacing: -0.5px; }
     border-color: #3B82F6;
 }
 
+/* Force light text inside assistant chat messages even under light theme */
+[data-testid="stChatMessage"] *,
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] li,
+[data-testid="stChatMessage"] span,
+[data-testid="stChatMessage"] div {
+    color: #E2E8F0 !important;
+}
+
+/* Force dark chat input area on all themes */
+[data-testid="stBottom"],
+[data-testid="stBottom"] > div,
+[data-testid="stBottomBlockContainer"] {
+    background-color: #0B1120 !important;
+}
+
+[data-testid="stChatInput"],
+[data-testid="stChatInput"] > div,
+[data-testid="stChatInput"] textarea,
+[data-testid="stChatInput"] [data-baseweb="textarea"],
+[data-testid="stChatInput"] [data-baseweb="base-input"] {
+    background-color: #111C2D !important;
+    color: #F8FAFC !important;
+    border-color: #334155 !important;
+}
+
+/* Style the Trace popover button consistently */
+div[data-testid="stPopover"] button {
+    background-color: #1E293B !important;
+    color: #E2E8F0 !important;
+    border: 1px solid #334155 !important;
+}
+
 [data-testid="stChatInput"] {
     background: #111C2D;
     border: 1px solid #334155;
