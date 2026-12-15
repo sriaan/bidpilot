@@ -1,0 +1,16 @@
+CLIENT: Atlas Holdings 3674
+CLIENT ID: C003674
+INDUSTRY: Manufacturing
+DOCUMENT TYPE: Account Review
+
+This is a synthetic account review for demonstration purposes.
+
+Account status: Churned
+Annual revenue: 840783596
+
+The account team should review the client's commercial
+requirements, operational risks, service history,
+and current contract status before making commitments.
+
+This document is synthetic demo data and is not a
+real customer agreement.

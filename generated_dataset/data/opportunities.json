@@ -1,0 +1,2702 @@
+[
+  {
+    "opportunity_id": "OPP00001",
+    "client_id": "C004078",
+    "name": "Evergreen Networks 4078 - Enterprise Deal",
+    "deal_value": 14454001,
+    "stage": "Qualification",
+    "expected_close_date": "2023-05-08",
+    "probability": 68
+  },
+  {
+    "opportunity_id": "OPP00002",
+    "client_id": "C002652",
+    "name": "Evergreen Industries 2652 - Enterprise Deal",
+    "deal_value": 44803838,
+    "stage": "Proposal",
+    "expected_close_date": "2024-08-25",
+    "probability": 42
+  },
+  {
+    "opportunity_id": "OPP00003",
+    "client_id": "C003068",
+    "name": "Nexus Holdings 3068 - Enterprise Deal",
+    "deal_value": 46337949,
+    "stage": "Qualification",
+    "expected_close_date": "2024-11-03",
+    "probability": 76
+  },
+  {
+    "opportunity_id": "OPP00004",
+    "client_id": "C001670",
+    "name": "Atlas Technologies 1670 - Enterprise Deal",
+    "deal_value": 367328,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-02-22",
+    "probability": 27
+  },
+  {
+    "opportunity_id": "OPP00005",
+    "client_id": "C004618",
+    "name": "Evergreen Networks 4618 - Enterprise Deal",
+    "deal_value": 17572132,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-09-09",
+    "probability": 66
+  },
+  {
+    "opportunity_id": "OPP00006",
+    "client_id": "C000423",
+    "name": "Silverline Systems 423 - Enterprise Deal",
+    "deal_value": 18774149,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-11-12",
+    "probability": 63
+  },
+  {
+    "opportunity_id": "OPP00007",
+    "client_id": "C003999",
+    "name": "Orion Systems 3999 - Enterprise Deal",
+    "deal_value": 10096855,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-09-04",
+    "probability": 27
+  },
+  {
+    "opportunity_id": "OPP00008",
+    "client_id": "C003654",
+    "name": "Vertex Technologies 3654 - Enterprise Deal",
+    "deal_value": 48426821,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-04-16",
+    "probability": 20
+  },
+  {
+    "opportunity_id": "OPP00009",
+    "client_id": "C004787",
+    "name": "Global Technologies 4787 - Enterprise Deal",
+    "deal_value": 4818394,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-11-19",
+    "probability": 37
+  },
+  {
+    "opportunity_id": "OPP00010",
+    "client_id": "C003703",
+    "name": "Summit Enterprises 3703 - Enterprise Deal",
+    "deal_value": 46658888,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-12-07",
+    "probability": 13
+  },
+  {
+    "opportunity_id": "OPP00011",
+    "client_id": "C000293",
+    "name": "Silverline Technologies 293 - Enterprise Deal",
+    "deal_value": 18179165,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-10-27",
+    "probability": 10
+  },
+  {
+    "opportunity_id": "OPP00012",
+    "client_id": "C001365",
+    "name": "Brightpath Networks 1365 - Enterprise Deal",
+    "deal_value": 46593622,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-01-06",
+    "probability": 81
+  },
+  {
+    "opportunity_id": "OPP00013",
+    "client_id": "C001383",
+    "name": "Evergreen Technologies 1383 - Enterprise Deal",
+    "deal_value": 14432493,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-06-25",
+    "probability": 82
+  },
+  {
+    "opportunity_id": "OPP00014",
+    "client_id": "C004000",
+    "name": "Apex Solutions 4000 - Enterprise Deal",
+    "deal_value": 281516,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-11-29",
+    "probability": 66
+  },
+  {
+    "opportunity_id": "OPP00015",
+    "client_id": "C003901",
+    "name": "Northstar Systems 3901 - Enterprise Deal",
+    "deal_value": 2718649,
+    "stage": "Qualification",
+    "expected_close_date": "2023-10-10",
+    "probability": 95
+  },
+  {
+    "opportunity_id": "OPP00016",
+    "client_id": "C001378",
+    "name": "Pioneer Industries 1378 - Enterprise Deal",
+    "deal_value": 20243825,
+    "stage": "Proposal",
+    "expected_close_date": "2023-07-02",
+    "probability": 46
+  },
+  {
+    "opportunity_id": "OPP00017",
+    "client_id": "C002038",
+    "name": "Summit Group 2038 - Enterprise Deal",
+    "deal_value": 5956505,
+    "stage": "Qualification",
+    "expected_close_date": "2022-09-16",
+    "probability": 89
+  },
+  {
+    "opportunity_id": "OPP00018",
+    "client_id": "C004699",
+    "name": "Quantum Technologies 4699 - Enterprise Deal",
+    "deal_value": 14671337,
+    "stage": "Proposal",
+    "expected_close_date": "2022-07-13",
+    "probability": 12
+  },
+  {
+    "opportunity_id": "OPP00019",
+    "client_id": "C001760",
+    "name": "Quantum Solutions 1760 - Enterprise Deal",
+    "deal_value": 27209443,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-08-30",
+    "probability": 43
+  },
+  {
+    "opportunity_id": "OPP00020",
+    "client_id": "C000289",
+    "name": "Brightpath Group 289 - Enterprise Deal",
+    "deal_value": 2484829,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-01-13",
+    "probability": 53
+  },
+  {
+    "opportunity_id": "OPP00021",
+    "client_id": "C002159",
+    "name": "Orion Enterprises 2159 - Enterprise Deal",
+    "deal_value": 9965576,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-02-19",
+    "probability": 85
+  },
+  {
+    "opportunity_id": "OPP00022",
+    "client_id": "C004219",
+    "name": "Nexus Technologies 4219 - Enterprise Deal",
+    "deal_value": 14544719,
+    "stage": "Qualification",
+    "expected_close_date": "2025-11-17",
+    "probability": 75
+  },
+  {
+    "opportunity_id": "OPP00023",
+    "client_id": "C001000",
+    "name": "Global Networks 1000 - Enterprise Deal",
+    "deal_value": 36684498,
+    "stage": "Qualification",
+    "expected_close_date": "2023-05-01",
+    "probability": 45
+  },
+  {
+    "opportunity_id": "OPP00024",
+    "client_id": "C001541",
+    "name": "Orion Group 1541 - Enterprise Deal",
+    "deal_value": 2068691,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-08-03",
+    "probability": 48
+  },
+  {
+    "opportunity_id": "OPP00025",
+    "client_id": "C004434",
+    "name": "Apex Solutions 4434 - Enterprise Deal",
+    "deal_value": 37058538,
+    "stage": "Proposal",
+    "expected_close_date": "2022-03-27",
+    "probability": 52
+  },
+  {
+    "opportunity_id": "OPP00026",
+    "client_id": "C002517",
+    "name": "Vertex Networks 2517 - Enterprise Deal",
+    "deal_value": 23270531,
+    "stage": "Qualification",
+    "expected_close_date": "2026-06-06",
+    "probability": 80
+  },
+  {
+    "opportunity_id": "OPP00027",
+    "client_id": "C001082",
+    "name": "Silverline Solutions 1082 - Enterprise Deal",
+    "deal_value": 33256565,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-11-05",
+    "probability": 86
+  },
+  {
+    "opportunity_id": "OPP00028",
+    "client_id": "C004462",
+    "name": "Meridian Industries 4462 - Enterprise Deal",
+    "deal_value": 47734713,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-11-27",
+    "probability": 57
+  },
+  {
+    "opportunity_id": "OPP00029",
+    "client_id": "C004542",
+    "name": "Atlas Systems 4542 - Enterprise Deal",
+    "deal_value": 6597228,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-10-07",
+    "probability": 45
+  },
+  {
+    "opportunity_id": "OPP00030",
+    "client_id": "C004148",
+    "name": "Pioneer Group 4148 - Enterprise Deal",
+    "deal_value": 37119449,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-05-02",
+    "probability": 93
+  },
+  {
+    "opportunity_id": "OPP00031",
+    "client_id": "C003600",
+    "name": "Summit Industries 3600 - Enterprise Deal",
+    "deal_value": 17432564,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-11-16",
+    "probability": 31
+  },
+  {
+    "opportunity_id": "OPP00032",
+    "client_id": "C001557",
+    "name": "Quantum Industries 1557 - Enterprise Deal",
+    "deal_value": 11574811,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-03-27",
+    "probability": 42
+  },
+  {
+    "opportunity_id": "OPP00033",
+    "client_id": "C001353",
+    "name": "Evergreen Enterprises 1353 - Enterprise Deal",
+    "deal_value": 22561030,
+    "stage": "Qualification",
+    "expected_close_date": "2023-09-13",
+    "probability": 62
+  },
+  {
+    "opportunity_id": "OPP00034",
+    "client_id": "C002283",
+    "name": "Pioneer Solutions 2283 - Enterprise Deal",
+    "deal_value": 31087832,
+    "stage": "Qualification",
+    "expected_close_date": "2025-11-27",
+    "probability": 72
+  },
+  {
+    "opportunity_id": "OPP00035",
+    "client_id": "C002398",
+    "name": "Vertex Networks 2398 - Enterprise Deal",
+    "deal_value": 9407521,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-01-12",
+    "probability": 79
+  },
+  {
+    "opportunity_id": "OPP00036",
+    "client_id": "C004464",
+    "name": "Pioneer Holdings 4464 - Enterprise Deal",
+    "deal_value": 20127660,
+    "stage": "Qualification",
+    "expected_close_date": "2024-04-14",
+    "probability": 65
+  },
+  {
+    "opportunity_id": "OPP00037",
+    "client_id": "C000696",
+    "name": "Summit Technologies 696 - Enterprise Deal",
+    "deal_value": 10175062,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-12-08",
+    "probability": 13
+  },
+  {
+    "opportunity_id": "OPP00038",
+    "client_id": "C000684",
+    "name": "Atlas Networks 684 - Enterprise Deal",
+    "deal_value": 4810175,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-09-30",
+    "probability": 14
+  },
+  {
+    "opportunity_id": "OPP00039",
+    "client_id": "C000824",
+    "name": "Vertex Technologies 824 - Enterprise Deal",
+    "deal_value": 10634017,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-12-12",
+    "probability": 24
+  },
+  {
+    "opportunity_id": "OPP00040",
+    "client_id": "C004543",
+    "name": "Atlas Group 4543 - Enterprise Deal",
+    "deal_value": 7152422,
+    "stage": "Qualification",
+    "expected_close_date": "2025-11-15",
+    "probability": 62
+  },
+  {
+    "opportunity_id": "OPP00041",
+    "client_id": "C000433",
+    "name": "Quantum Networks 433 - Enterprise Deal",
+    "deal_value": 30721902,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-01-01",
+    "probability": 22
+  },
+  {
+    "opportunity_id": "OPP00042",
+    "client_id": "C000189",
+    "name": "Northstar Enterprises 189 - Enterprise Deal",
+    "deal_value": 39323146,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-06-04",
+    "probability": 93
+  },
+  {
+    "opportunity_id": "OPP00043",
+    "client_id": "C001336",
+    "name": "Atlas Enterprises 1336 - Enterprise Deal",
+    "deal_value": 27527622,
+    "stage": "Proposal",
+    "expected_close_date": "2022-07-09",
+    "probability": 58
+  },
+  {
+    "opportunity_id": "OPP00044",
+    "client_id": "C004596",
+    "name": "Bluewave Systems 4596 - Enterprise Deal",
+    "deal_value": 18303034,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-01-05",
+    "probability": 12
+  },
+  {
+    "opportunity_id": "OPP00045",
+    "client_id": "C001282",
+    "name": "Nexus Holdings 1282 - Enterprise Deal",
+    "deal_value": 3264634,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-02-04",
+    "probability": 18
+  },
+  {
+    "opportunity_id": "OPP00046",
+    "client_id": "C002556",
+    "name": "Summit Holdings 2556 - Enterprise Deal",
+    "deal_value": 4647570,
+    "stage": "Qualification",
+    "expected_close_date": "2025-04-26",
+    "probability": 26
+  },
+  {
+    "opportunity_id": "OPP00047",
+    "client_id": "C002304",
+    "name": "Bluewave Solutions 2304 - Enterprise Deal",
+    "deal_value": 17337908,
+    "stage": "Proposal",
+    "expected_close_date": "2023-01-08",
+    "probability": 84
+  },
+  {
+    "opportunity_id": "OPP00048",
+    "client_id": "C002927",
+    "name": "Atlas Technologies 2927 - Enterprise Deal",
+    "deal_value": 20037926,
+    "stage": "Qualification",
+    "expected_close_date": "2025-09-22",
+    "probability": 54
+  },
+  {
+    "opportunity_id": "OPP00049",
+    "client_id": "C003569",
+    "name": "Northstar Holdings 3569 - Enterprise Deal",
+    "deal_value": 35741614,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-08-08",
+    "probability": 28
+  },
+  {
+    "opportunity_id": "OPP00050",
+    "client_id": "C004696",
+    "name": "Northstar Holdings 4696 - Enterprise Deal",
+    "deal_value": 26528499,
+    "stage": "Qualification",
+    "expected_close_date": "2025-12-20",
+    "probability": 72
+  },
+  {
+    "opportunity_id": "OPP00051",
+    "client_id": "C001417",
+    "name": "Quantum Solutions 1417 - Enterprise Deal",
+    "deal_value": 18694410,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-05-20",
+    "probability": 27
+  },
+  {
+    "opportunity_id": "OPP00052",
+    "client_id": "C004032",
+    "name": "Bluewave Industries 4032 - Enterprise Deal",
+    "deal_value": 45395079,
+    "stage": "Proposal",
+    "expected_close_date": "2022-05-20",
+    "probability": 77
+  },
+  {
+    "opportunity_id": "OPP00053",
+    "client_id": "C004552",
+    "name": "Vertex Group 4552 - Enterprise Deal",
+    "deal_value": 38311957,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-03-17",
+    "probability": 65
+  },
+  {
+    "opportunity_id": "OPP00054",
+    "client_id": "C000390",
+    "name": "Silverline Enterprises 390 - Enterprise Deal",
+    "deal_value": 20816308,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-03-08",
+    "probability": 28
+  },
+  {
+    "opportunity_id": "OPP00055",
+    "client_id": "C000142",
+    "name": "Vertex Systems 142 - Enterprise Deal",
+    "deal_value": 14244818,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-07-31",
+    "probability": 46
+  },
+  {
+    "opportunity_id": "OPP00056",
+    "client_id": "C002899",
+    "name": "Northstar Networks 2899 - Enterprise Deal",
+    "deal_value": 32012253,
+    "stage": "Qualification",
+    "expected_close_date": "2025-03-27",
+    "probability": 89
+  },
+  {
+    "opportunity_id": "OPP00057",
+    "client_id": "C000625",
+    "name": "Orion Holdings 625 - Enterprise Deal",
+    "deal_value": 44861198,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-10-24",
+    "probability": 71
+  },
+  {
+    "opportunity_id": "OPP00058",
+    "client_id": "C001639",
+    "name": "Orion Technologies 1639 - Enterprise Deal",
+    "deal_value": 18995918,
+    "stage": "Proposal",
+    "expected_close_date": "2026-10-13",
+    "probability": 90
+  },
+  {
+    "opportunity_id": "OPP00059",
+    "client_id": "C000607",
+    "name": "Brightpath Networks 607 - Enterprise Deal",
+    "deal_value": 17162321,
+    "stage": "Proposal",
+    "expected_close_date": "2022-07-07",
+    "probability": 22
+  },
+  {
+    "opportunity_id": "OPP00060",
+    "client_id": "C002281",
+    "name": "Brightpath Group 2281 - Enterprise Deal",
+    "deal_value": 1760044,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-09-05",
+    "probability": 81
+  },
+  {
+    "opportunity_id": "OPP00061",
+    "client_id": "C000636",
+    "name": "Quantum Industries 636 - Enterprise Deal",
+    "deal_value": 15600747,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-09-20",
+    "probability": 58
+  },
+  {
+    "opportunity_id": "OPP00062",
+    "client_id": "C002560",
+    "name": "Nexus Technologies 2560 - Enterprise Deal",
+    "deal_value": 40199784,
+    "stage": "Proposal",
+    "expected_close_date": "2026-08-19",
+    "probability": 85
+  },
+  {
+    "opportunity_id": "OPP00063",
+    "client_id": "C000082",
+    "name": "Nexus Holdings 82 - Enterprise Deal",
+    "deal_value": 33293047,
+    "stage": "Qualification",
+    "expected_close_date": "2023-01-28",
+    "probability": 76
+  },
+  {
+    "opportunity_id": "OPP00064",
+    "client_id": "C001817",
+    "name": "Silverline Industries 1817 - Enterprise Deal",
+    "deal_value": 37930578,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-12-21",
+    "probability": 69
+  },
+  {
+    "opportunity_id": "OPP00065",
+    "client_id": "C000939",
+    "name": "Bluewave Systems 939 - Enterprise Deal",
+    "deal_value": 14877767,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-10-20",
+    "probability": 48
+  },
+  {
+    "opportunity_id": "OPP00066",
+    "client_id": "C004010",
+    "name": "Meridian Group 4010 - Enterprise Deal",
+    "deal_value": 3908926,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-09-28",
+    "probability": 48
+  },
+  {
+    "opportunity_id": "OPP00067",
+    "client_id": "C004661",
+    "name": "Pioneer Holdings 4661 - Enterprise Deal",
+    "deal_value": 9072493,
+    "stage": "Proposal",
+    "expected_close_date": "2026-08-29",
+    "probability": 26
+  },
+  {
+    "opportunity_id": "OPP00068",
+    "client_id": "C002577",
+    "name": "Nexus Networks 2577 - Enterprise Deal",
+    "deal_value": 46755638,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-06-24",
+    "probability": 22
+  },
+  {
+    "opportunity_id": "OPP00069",
+    "client_id": "C003451",
+    "name": "Meridian Group 3451 - Enterprise Deal",
+    "deal_value": 48707546,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-04-12",
+    "probability": 13
+  },
+  {
+    "opportunity_id": "OPP00070",
+    "client_id": "C002296",
+    "name": "Northstar Group 2296 - Enterprise Deal",
+    "deal_value": 33720840,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-01-08",
+    "probability": 30
+  },
+  {
+    "opportunity_id": "OPP00071",
+    "client_id": "C002160",
+    "name": "Apex Group 2160 - Enterprise Deal",
+    "deal_value": 7965229,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-03-31",
+    "probability": 91
+  },
+  {
+    "opportunity_id": "OPP00072",
+    "client_id": "C002301",
+    "name": "Pioneer Solutions 2301 - Enterprise Deal",
+    "deal_value": 47290069,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-05-28",
+    "probability": 49
+  },
+  {
+    "opportunity_id": "OPP00073",
+    "client_id": "C003345",
+    "name": "Evergreen Enterprises 3345 - Enterprise Deal",
+    "deal_value": 26580009,
+    "stage": "Proposal",
+    "expected_close_date": "2025-05-21",
+    "probability": 71
+  },
+  {
+    "opportunity_id": "OPP00074",
+    "client_id": "C000652",
+    "name": "Meridian Technologies 652 - Enterprise Deal",
+    "deal_value": 33695337,
+    "stage": "Qualification",
+    "expected_close_date": "2026-09-18",
+    "probability": 21
+  },
+  {
+    "opportunity_id": "OPP00075",
+    "client_id": "C001143",
+    "name": "Nexus Systems 1143 - Enterprise Deal",
+    "deal_value": 49230561,
+    "stage": "Qualification",
+    "expected_close_date": "2024-02-29",
+    "probability": 36
+  },
+  {
+    "opportunity_id": "OPP00076",
+    "client_id": "C001975",
+    "name": "Pioneer Technologies 1975 - Enterprise Deal",
+    "deal_value": 23847665,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-01-01",
+    "probability": 91
+  },
+  {
+    "opportunity_id": "OPP00077",
+    "client_id": "C004738",
+    "name": "Global Group 4738 - Enterprise Deal",
+    "deal_value": 41199806,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-06-22",
+    "probability": 44
+  },
+  {
+    "opportunity_id": "OPP00078",
+    "client_id": "C004896",
+    "name": "Atlas Systems 4896 - Enterprise Deal",
+    "deal_value": 31478577,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-04-08",
+    "probability": 68
+  },
+  {
+    "opportunity_id": "OPP00079",
+    "client_id": "C002917",
+    "name": "Global Solutions 2917 - Enterprise Deal",
+    "deal_value": 28190277,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-02-15",
+    "probability": 94
+  },
+  {
+    "opportunity_id": "OPP00080",
+    "client_id": "C003458",
+    "name": "Silverline Industries 3458 - Enterprise Deal",
+    "deal_value": 33388281,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-03-23",
+    "probability": 66
+  },
+  {
+    "opportunity_id": "OPP00081",
+    "client_id": "C002094",
+    "name": "Apex Networks 2094 - Enterprise Deal",
+    "deal_value": 38688801,
+    "stage": "Qualification",
+    "expected_close_date": "2023-03-27",
+    "probability": 48
+  },
+  {
+    "opportunity_id": "OPP00082",
+    "client_id": "C004182",
+    "name": "Apex Group 4182 - Enterprise Deal",
+    "deal_value": 7024922,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-04-11",
+    "probability": 45
+  },
+  {
+    "opportunity_id": "OPP00083",
+    "client_id": "C000100",
+    "name": "Brightpath Solutions 100 - Enterprise Deal",
+    "deal_value": 14361006,
+    "stage": "Proposal",
+    "expected_close_date": "2023-09-10",
+    "probability": 28
+  },
+  {
+    "opportunity_id": "OPP00084",
+    "client_id": "C001323",
+    "name": "Vertex Technologies 1323 - Enterprise Deal",
+    "deal_value": 7522717,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-12-07",
+    "probability": 42
+  },
+  {
+    "opportunity_id": "OPP00085",
+    "client_id": "C002893",
+    "name": "Bluewave Holdings 2893 - Enterprise Deal",
+    "deal_value": 13495049,
+    "stage": "Proposal",
+    "expected_close_date": "2026-11-22",
+    "probability": 46
+  },
+  {
+    "opportunity_id": "OPP00086",
+    "client_id": "C002351",
+    "name": "Summit Enterprises 2351 - Enterprise Deal",
+    "deal_value": 46484467,
+    "stage": "Proposal",
+    "expected_close_date": "2022-09-03",
+    "probability": 49
+  },
+  {
+    "opportunity_id": "OPP00087",
+    "client_id": "C003270",
+    "name": "Vertex Solutions 3270 - Enterprise Deal",
+    "deal_value": 6481051,
+    "stage": "Qualification",
+    "expected_close_date": "2022-02-03",
+    "probability": 46
+  },
+  {
+    "opportunity_id": "OPP00088",
+    "client_id": "C004688",
+    "name": "Quantum Industries 4688 - Enterprise Deal",
+    "deal_value": 34573299,
+    "stage": "Proposal",
+    "expected_close_date": "2023-10-08",
+    "probability": 89
+  },
+  {
+    "opportunity_id": "OPP00089",
+    "client_id": "C000352",
+    "name": "Orion Enterprises 352 - Enterprise Deal",
+    "deal_value": 3641924,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-09-23",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00090",
+    "client_id": "C000822",
+    "name": "Global Technologies 822 - Enterprise Deal",
+    "deal_value": 41583283,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-01-29",
+    "probability": 64
+  },
+  {
+    "opportunity_id": "OPP00091",
+    "client_id": "C002997",
+    "name": "Nexus Holdings 2997 - Enterprise Deal",
+    "deal_value": 5169933,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-03-30",
+    "probability": 84
+  },
+  {
+    "opportunity_id": "OPP00092",
+    "client_id": "C000470",
+    "name": "Vertex Group 470 - Enterprise Deal",
+    "deal_value": 21754883,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-09-26",
+    "probability": 20
+  },
+  {
+    "opportunity_id": "OPP00093",
+    "client_id": "C004399",
+    "name": "Quantum Group 4399 - Enterprise Deal",
+    "deal_value": 15326988,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-04-25",
+    "probability": 55
+  },
+  {
+    "opportunity_id": "OPP00094",
+    "client_id": "C001676",
+    "name": "Meridian Enterprises 1676 - Enterprise Deal",
+    "deal_value": 41670212,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-03-26",
+    "probability": 14
+  },
+  {
+    "opportunity_id": "OPP00095",
+    "client_id": "C000298",
+    "name": "Brightpath Enterprises 298 - Enterprise Deal",
+    "deal_value": 21629003,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-01-08",
+    "probability": 37
+  },
+  {
+    "opportunity_id": "OPP00096",
+    "client_id": "C002094",
+    "name": "Apex Networks 2094 - Enterprise Deal",
+    "deal_value": 6222886,
+    "stage": "Qualification",
+    "expected_close_date": "2025-01-16",
+    "probability": 16
+  },
+  {
+    "opportunity_id": "OPP00097",
+    "client_id": "C004080",
+    "name": "Summit Systems 4080 - Enterprise Deal",
+    "deal_value": 24119860,
+    "stage": "Qualification",
+    "expected_close_date": "2025-04-24",
+    "probability": 52
+  },
+  {
+    "opportunity_id": "OPP00098",
+    "client_id": "C000483",
+    "name": "Quantum Solutions 483 - Enterprise Deal",
+    "deal_value": 44249227,
+    "stage": "Proposal",
+    "expected_close_date": "2023-10-25",
+    "probability": 44
+  },
+  {
+    "opportunity_id": "OPP00099",
+    "client_id": "C003051",
+    "name": "Quantum Enterprises 3051 - Enterprise Deal",
+    "deal_value": 7633661,
+    "stage": "Proposal",
+    "expected_close_date": "2024-05-30",
+    "probability": 45
+  },
+  {
+    "opportunity_id": "OPP00100",
+    "client_id": "C000307",
+    "name": "Evergreen Holdings 307 - Enterprise Deal",
+    "deal_value": 8541355,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-09-03",
+    "probability": 32
+  },
+  {
+    "opportunity_id": "OPP00101",
+    "client_id": "C001223",
+    "name": "Atlas Industries 1223 - Enterprise Deal",
+    "deal_value": 46299517,
+    "stage": "Qualification",
+    "expected_close_date": "2025-09-24",
+    "probability": 81
+  },
+  {
+    "opportunity_id": "OPP00102",
+    "client_id": "C002725",
+    "name": "Apex Technologies 2725 - Enterprise Deal",
+    "deal_value": 39405933,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-01-06",
+    "probability": 34
+  },
+  {
+    "opportunity_id": "OPP00103",
+    "client_id": "C000817",
+    "name": "Apex Technologies 817 - Enterprise Deal",
+    "deal_value": 9824444,
+    "stage": "Qualification",
+    "expected_close_date": "2024-01-08",
+    "probability": 53
+  },
+  {
+    "opportunity_id": "OPP00104",
+    "client_id": "C004697",
+    "name": "Orion Enterprises 4697 - Enterprise Deal",
+    "deal_value": 24043493,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-06-11",
+    "probability": 57
+  },
+  {
+    "opportunity_id": "OPP00105",
+    "client_id": "C004674",
+    "name": "Evergreen Technologies 4674 - Enterprise Deal",
+    "deal_value": 11700264,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-05-24",
+    "probability": 87
+  },
+  {
+    "opportunity_id": "OPP00106",
+    "client_id": "C003600",
+    "name": "Summit Industries 3600 - Enterprise Deal",
+    "deal_value": 7563190,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-03-12",
+    "probability": 53
+  },
+  {
+    "opportunity_id": "OPP00107",
+    "client_id": "C002644",
+    "name": "Apex Industries 2644 - Enterprise Deal",
+    "deal_value": 14643703,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-07-18",
+    "probability": 15
+  },
+  {
+    "opportunity_id": "OPP00108",
+    "client_id": "C000968",
+    "name": "Pioneer Industries 968 - Enterprise Deal",
+    "deal_value": 36733568,
+    "stage": "Qualification",
+    "expected_close_date": "2022-08-12",
+    "probability": 92
+  },
+  {
+    "opportunity_id": "OPP00109",
+    "client_id": "C003854",
+    "name": "Brightpath Networks 3854 - Enterprise Deal",
+    "deal_value": 119335,
+    "stage": "Proposal",
+    "expected_close_date": "2022-09-23",
+    "probability": 80
+  },
+  {
+    "opportunity_id": "OPP00110",
+    "client_id": "C000363",
+    "name": "Global Technologies 363 - Enterprise Deal",
+    "deal_value": 45101805,
+    "stage": "Proposal",
+    "expected_close_date": "2022-11-06",
+    "probability": 55
+  },
+  {
+    "opportunity_id": "OPP00111",
+    "client_id": "C001648",
+    "name": "Bluewave Group 1648 - Enterprise Deal",
+    "deal_value": 36157260,
+    "stage": "Proposal",
+    "expected_close_date": "2024-03-23",
+    "probability": 19
+  },
+  {
+    "opportunity_id": "OPP00112",
+    "client_id": "C002351",
+    "name": "Summit Enterprises 2351 - Enterprise Deal",
+    "deal_value": 18052656,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-09-06",
+    "probability": 70
+  },
+  {
+    "opportunity_id": "OPP00113",
+    "client_id": "C004748",
+    "name": "Bluewave Group 4748 - Enterprise Deal",
+    "deal_value": 10573047,
+    "stage": "Qualification",
+    "expected_close_date": "2025-09-02",
+    "probability": 63
+  },
+  {
+    "opportunity_id": "OPP00114",
+    "client_id": "C002769",
+    "name": "Pioneer Industries 2769 - Enterprise Deal",
+    "deal_value": 5016291,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-09-05",
+    "probability": 79
+  },
+  {
+    "opportunity_id": "OPP00115",
+    "client_id": "C000989",
+    "name": "Meridian Industries 989 - Enterprise Deal",
+    "deal_value": 4341180,
+    "stage": "Qualification",
+    "expected_close_date": "2026-11-06",
+    "probability": 47
+  },
+  {
+    "opportunity_id": "OPP00116",
+    "client_id": "C003346",
+    "name": "Pioneer Technologies 3346 - Enterprise Deal",
+    "deal_value": 37213695,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-12-31",
+    "probability": 58
+  },
+  {
+    "opportunity_id": "OPP00117",
+    "client_id": "C000947",
+    "name": "Apex Solutions 947 - Enterprise Deal",
+    "deal_value": 8033363,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-04-26",
+    "probability": 71
+  },
+  {
+    "opportunity_id": "OPP00118",
+    "client_id": "C000119",
+    "name": "Atlas Enterprises 119 - Enterprise Deal",
+    "deal_value": 11710296,
+    "stage": "Qualification",
+    "expected_close_date": "2024-02-07",
+    "probability": 36
+  },
+  {
+    "opportunity_id": "OPP00119",
+    "client_id": "C004466",
+    "name": "Silverline Networks 4466 - Enterprise Deal",
+    "deal_value": 17375427,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-03-27",
+    "probability": 36
+  },
+  {
+    "opportunity_id": "OPP00120",
+    "client_id": "C002970",
+    "name": "Brightpath Industries 2970 - Enterprise Deal",
+    "deal_value": 21961610,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-05-11",
+    "probability": 60
+  },
+  {
+    "opportunity_id": "OPP00121",
+    "client_id": "C003780",
+    "name": "Quantum Technologies 3780 - Enterprise Deal",
+    "deal_value": 15109241,
+    "stage": "Qualification",
+    "expected_close_date": "2023-02-12",
+    "probability": 95
+  },
+  {
+    "opportunity_id": "OPP00122",
+    "client_id": "C000879",
+    "name": "Vertex Group 879 - Enterprise Deal",
+    "deal_value": 10288305,
+    "stage": "Qualification",
+    "expected_close_date": "2023-02-20",
+    "probability": 19
+  },
+  {
+    "opportunity_id": "OPP00123",
+    "client_id": "C001513",
+    "name": "Orion Group 1513 - Enterprise Deal",
+    "deal_value": 20924489,
+    "stage": "Proposal",
+    "expected_close_date": "2023-06-07",
+    "probability": 95
+  },
+  {
+    "opportunity_id": "OPP00124",
+    "client_id": "C003123",
+    "name": "Northstar Enterprises 3123 - Enterprise Deal",
+    "deal_value": 25572778,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-09-20",
+    "probability": 87
+  },
+  {
+    "opportunity_id": "OPP00125",
+    "client_id": "C000912",
+    "name": "Atlas Industries 912 - Enterprise Deal",
+    "deal_value": 13610933,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-01-01",
+    "probability": 20
+  },
+  {
+    "opportunity_id": "OPP00126",
+    "client_id": "C002742",
+    "name": "Evergreen Industries 2742 - Enterprise Deal",
+    "deal_value": 15333170,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-07-20",
+    "probability": 43
+  },
+  {
+    "opportunity_id": "OPP00127",
+    "client_id": "C000119",
+    "name": "Atlas Enterprises 119 - Enterprise Deal",
+    "deal_value": 25871430,
+    "stage": "Qualification",
+    "expected_close_date": "2022-06-07",
+    "probability": 47
+  },
+  {
+    "opportunity_id": "OPP00128",
+    "client_id": "C003434",
+    "name": "Atlas Systems 3434 - Enterprise Deal",
+    "deal_value": 48944332,
+    "stage": "Qualification",
+    "expected_close_date": "2025-11-25",
+    "probability": 26
+  },
+  {
+    "opportunity_id": "OPP00129",
+    "client_id": "C000077",
+    "name": "Bluewave Holdings 77 - Enterprise Deal",
+    "deal_value": 23132411,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-07-18",
+    "probability": 86
+  },
+  {
+    "opportunity_id": "OPP00130",
+    "client_id": "C004571",
+    "name": "Quantum Enterprises 4571 - Enterprise Deal",
+    "deal_value": 18983273,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-07-14",
+    "probability": 57
+  },
+  {
+    "opportunity_id": "OPP00131",
+    "client_id": "C001802",
+    "name": "Apex Group 1802 - Enterprise Deal",
+    "deal_value": 41645770,
+    "stage": "Proposal",
+    "expected_close_date": "2024-05-21",
+    "probability": 17
+  },
+  {
+    "opportunity_id": "OPP00132",
+    "client_id": "C000229",
+    "name": "Silverline Technologies 229 - Enterprise Deal",
+    "deal_value": 32280904,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-11-22",
+    "probability": 23
+  },
+  {
+    "opportunity_id": "OPP00133",
+    "client_id": "C001656",
+    "name": "Apex Solutions 1656 - Enterprise Deal",
+    "deal_value": 46085563,
+    "stage": "Proposal",
+    "expected_close_date": "2024-01-27",
+    "probability": 40
+  },
+  {
+    "opportunity_id": "OPP00134",
+    "client_id": "C001730",
+    "name": "Orion Systems 1730 - Enterprise Deal",
+    "deal_value": 46670372,
+    "stage": "Proposal",
+    "expected_close_date": "2024-05-27",
+    "probability": 89
+  },
+  {
+    "opportunity_id": "OPP00135",
+    "client_id": "C002256",
+    "name": "Bluewave Holdings 2256 - Enterprise Deal",
+    "deal_value": 4328556,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-12-19",
+    "probability": 24
+  },
+  {
+    "opportunity_id": "OPP00136",
+    "client_id": "C004108",
+    "name": "Meridian Systems 4108 - Enterprise Deal",
+    "deal_value": 2072539,
+    "stage": "Qualification",
+    "expected_close_date": "2024-07-07",
+    "probability": 94
+  },
+  {
+    "opportunity_id": "OPP00137",
+    "client_id": "C002866",
+    "name": "Bluewave Systems 2866 - Enterprise Deal",
+    "deal_value": 26039048,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-01-01",
+    "probability": 28
+  },
+  {
+    "opportunity_id": "OPP00138",
+    "client_id": "C002754",
+    "name": "Global Industries 2754 - Enterprise Deal",
+    "deal_value": 22106194,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-11-11",
+    "probability": 40
+  },
+  {
+    "opportunity_id": "OPP00139",
+    "client_id": "C004148",
+    "name": "Pioneer Group 4148 - Enterprise Deal",
+    "deal_value": 28674263,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-03-08",
+    "probability": 58
+  },
+  {
+    "opportunity_id": "OPP00140",
+    "client_id": "C000723",
+    "name": "Silverline Industries 723 - Enterprise Deal",
+    "deal_value": 9555287,
+    "stage": "Proposal",
+    "expected_close_date": "2025-10-24",
+    "probability": 53
+  },
+  {
+    "opportunity_id": "OPP00141",
+    "client_id": "C004270",
+    "name": "Brightpath Solutions 4270 - Enterprise Deal",
+    "deal_value": 32747394,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-01-05",
+    "probability": 53
+  },
+  {
+    "opportunity_id": "OPP00142",
+    "client_id": "C000038",
+    "name": "Vertex Networks 38 - Enterprise Deal",
+    "deal_value": 32264720,
+    "stage": "Proposal",
+    "expected_close_date": "2022-03-27",
+    "probability": 86
+  },
+  {
+    "opportunity_id": "OPP00143",
+    "client_id": "C000507",
+    "name": "Nexus Enterprises 507 - Enterprise Deal",
+    "deal_value": 32395276,
+    "stage": "Proposal",
+    "expected_close_date": "2025-03-04",
+    "probability": 42
+  },
+  {
+    "opportunity_id": "OPP00144",
+    "client_id": "C004333",
+    "name": "Bluewave Enterprises 4333 - Enterprise Deal",
+    "deal_value": 21156001,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-06-17",
+    "probability": 41
+  },
+  {
+    "opportunity_id": "OPP00145",
+    "client_id": "C003169",
+    "name": "Pioneer Group 3169 - Enterprise Deal",
+    "deal_value": 28693683,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-06-24",
+    "probability": 34
+  },
+  {
+    "opportunity_id": "OPP00146",
+    "client_id": "C000802",
+    "name": "Vertex Group 802 - Enterprise Deal",
+    "deal_value": 14442042,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-02-25",
+    "probability": 61
+  },
+  {
+    "opportunity_id": "OPP00147",
+    "client_id": "C001463",
+    "name": "Apex Group 1463 - Enterprise Deal",
+    "deal_value": 46394994,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-03-23",
+    "probability": 41
+  },
+  {
+    "opportunity_id": "OPP00148",
+    "client_id": "C001674",
+    "name": "Meridian Industries 1674 - Enterprise Deal",
+    "deal_value": 36662318,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-07-28",
+    "probability": 52
+  },
+  {
+    "opportunity_id": "OPP00149",
+    "client_id": "C002522",
+    "name": "Northstar Group 2522 - Enterprise Deal",
+    "deal_value": 32942225,
+    "stage": "Qualification",
+    "expected_close_date": "2022-08-30",
+    "probability": 95
+  },
+  {
+    "opportunity_id": "OPP00150",
+    "client_id": "C000651",
+    "name": "Quantum Group 651 - Enterprise Deal",
+    "deal_value": 12285829,
+    "stage": "Qualification",
+    "expected_close_date": "2023-08-12",
+    "probability": 35
+  },
+  {
+    "opportunity_id": "OPP00151",
+    "client_id": "C002938",
+    "name": "Atlas Networks 2938 - Enterprise Deal",
+    "deal_value": 40895225,
+    "stage": "Proposal",
+    "expected_close_date": "2025-06-19",
+    "probability": 39
+  },
+  {
+    "opportunity_id": "OPP00152",
+    "client_id": "C004670",
+    "name": "Quantum Networks 4670 - Enterprise Deal",
+    "deal_value": 17519470,
+    "stage": "Proposal",
+    "expected_close_date": "2024-06-30",
+    "probability": 31
+  },
+  {
+    "opportunity_id": "OPP00153",
+    "client_id": "C004193",
+    "name": "Evergreen Networks 4193 - Enterprise Deal",
+    "deal_value": 10105553,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-11-12",
+    "probability": 25
+  },
+  {
+    "opportunity_id": "OPP00154",
+    "client_id": "C002878",
+    "name": "Nexus Industries 2878 - Enterprise Deal",
+    "deal_value": 28062540,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-03-02",
+    "probability": 89
+  },
+  {
+    "opportunity_id": "OPP00155",
+    "client_id": "C003129",
+    "name": "Pioneer Systems 3129 - Enterprise Deal",
+    "deal_value": 1022000,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-04-21",
+    "probability": 32
+  },
+  {
+    "opportunity_id": "OPP00156",
+    "client_id": "C004549",
+    "name": "Meridian Enterprises 4549 - Enterprise Deal",
+    "deal_value": 44238980,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-07-31",
+    "probability": 49
+  },
+  {
+    "opportunity_id": "OPP00157",
+    "client_id": "C003771",
+    "name": "Quantum Solutions 3771 - Enterprise Deal",
+    "deal_value": 31291303,
+    "stage": "Qualification",
+    "expected_close_date": "2024-02-27",
+    "probability": 45
+  },
+  {
+    "opportunity_id": "OPP00158",
+    "client_id": "C004448",
+    "name": "Northstar Solutions 4448 - Enterprise Deal",
+    "deal_value": 5378926,
+    "stage": "Proposal",
+    "expected_close_date": "2023-05-06",
+    "probability": 53
+  },
+  {
+    "opportunity_id": "OPP00159",
+    "client_id": "C004093",
+    "name": "Evergreen Networks 4093 - Enterprise Deal",
+    "deal_value": 35165644,
+    "stage": "Proposal",
+    "expected_close_date": "2025-06-19",
+    "probability": 85
+  },
+  {
+    "opportunity_id": "OPP00160",
+    "client_id": "C001272",
+    "name": "Orion Holdings 1272 - Enterprise Deal",
+    "deal_value": 18094423,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-09-25",
+    "probability": 39
+  },
+  {
+    "opportunity_id": "OPP00161",
+    "client_id": "C002664",
+    "name": "Pioneer Holdings 2664 - Enterprise Deal",
+    "deal_value": 3080522,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-01-23",
+    "probability": 76
+  },
+  {
+    "opportunity_id": "OPP00162",
+    "client_id": "C002559",
+    "name": "Summit Technologies 2559 - Enterprise Deal",
+    "deal_value": 14547087,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-05-23",
+    "probability": 85
+  },
+  {
+    "opportunity_id": "OPP00163",
+    "client_id": "C001827",
+    "name": "Meridian Solutions 1827 - Enterprise Deal",
+    "deal_value": 44822147,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-03-08",
+    "probability": 13
+  },
+  {
+    "opportunity_id": "OPP00164",
+    "client_id": "C003212",
+    "name": "Meridian Systems 3212 - Enterprise Deal",
+    "deal_value": 47068479,
+    "stage": "Proposal",
+    "expected_close_date": "2026-11-22",
+    "probability": 64
+  },
+  {
+    "opportunity_id": "OPP00165",
+    "client_id": "C001609",
+    "name": "Evergreen Systems 1609 - Enterprise Deal",
+    "deal_value": 36526095,
+    "stage": "Proposal",
+    "expected_close_date": "2023-04-17",
+    "probability": 89
+  },
+  {
+    "opportunity_id": "OPP00166",
+    "client_id": "C000899",
+    "name": "Bluewave Industries 899 - Enterprise Deal",
+    "deal_value": 40336240,
+    "stage": "Proposal",
+    "expected_close_date": "2025-04-13",
+    "probability": 47
+  },
+  {
+    "opportunity_id": "OPP00167",
+    "client_id": "C003853",
+    "name": "Silverline Solutions 3853 - Enterprise Deal",
+    "deal_value": 46962594,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-11-08",
+    "probability": 94
+  },
+  {
+    "opportunity_id": "OPP00168",
+    "client_id": "C003857",
+    "name": "Evergreen Systems 3857 - Enterprise Deal",
+    "deal_value": 18797221,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-06-07",
+    "probability": 42
+  },
+  {
+    "opportunity_id": "OPP00169",
+    "client_id": "C002949",
+    "name": "Atlas Holdings 2949 - Enterprise Deal",
+    "deal_value": 28260786,
+    "stage": "Qualification",
+    "expected_close_date": "2026-10-28",
+    "probability": 34
+  },
+  {
+    "opportunity_id": "OPP00170",
+    "client_id": "C000998",
+    "name": "Atlas Networks 998 - Enterprise Deal",
+    "deal_value": 43655941,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-04-22",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00171",
+    "client_id": "C003159",
+    "name": "Brightpath Technologies 3159 - Enterprise Deal",
+    "deal_value": 24299061,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-01-10",
+    "probability": 70
+  },
+  {
+    "opportunity_id": "OPP00172",
+    "client_id": "C004895",
+    "name": "Atlas Solutions 4895 - Enterprise Deal",
+    "deal_value": 40172356,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-11-23",
+    "probability": 24
+  },
+  {
+    "opportunity_id": "OPP00173",
+    "client_id": "C001447",
+    "name": "Meridian Group 1447 - Enterprise Deal",
+    "deal_value": 40775650,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-08-27",
+    "probability": 51
+  },
+  {
+    "opportunity_id": "OPP00174",
+    "client_id": "C002332",
+    "name": "Evergreen Solutions 2332 - Enterprise Deal",
+    "deal_value": 34975726,
+    "stage": "Proposal",
+    "expected_close_date": "2024-08-01",
+    "probability": 73
+  },
+  {
+    "opportunity_id": "OPP00175",
+    "client_id": "C001024",
+    "name": "Quantum Enterprises 1024 - Enterprise Deal",
+    "deal_value": 38081156,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-05-22",
+    "probability": 20
+  },
+  {
+    "opportunity_id": "OPP00176",
+    "client_id": "C000997",
+    "name": "Pioneer Networks 997 - Enterprise Deal",
+    "deal_value": 41957559,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-06-24",
+    "probability": 24
+  },
+  {
+    "opportunity_id": "OPP00177",
+    "client_id": "C001863",
+    "name": "Vertex Enterprises 1863 - Enterprise Deal",
+    "deal_value": 26894127,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-09-28",
+    "probability": 67
+  },
+  {
+    "opportunity_id": "OPP00178",
+    "client_id": "C003857",
+    "name": "Evergreen Systems 3857 - Enterprise Deal",
+    "deal_value": 10890356,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-07-17",
+    "probability": 25
+  },
+  {
+    "opportunity_id": "OPP00179",
+    "client_id": "C004444",
+    "name": "Evergreen Enterprises 4444 - Enterprise Deal",
+    "deal_value": 33820413,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-11-03",
+    "probability": 49
+  },
+  {
+    "opportunity_id": "OPP00180",
+    "client_id": "C000356",
+    "name": "Quantum Solutions 356 - Enterprise Deal",
+    "deal_value": 49349838,
+    "stage": "Qualification",
+    "expected_close_date": "2026-06-21",
+    "probability": 42
+  },
+  {
+    "opportunity_id": "OPP00181",
+    "client_id": "C003664",
+    "name": "Silverline Solutions 3664 - Enterprise Deal",
+    "deal_value": 46869888,
+    "stage": "Qualification",
+    "expected_close_date": "2025-02-13",
+    "probability": 32
+  },
+  {
+    "opportunity_id": "OPP00182",
+    "client_id": "C001631",
+    "name": "Orion Technologies 1631 - Enterprise Deal",
+    "deal_value": 6007457,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-05-29",
+    "probability": 58
+  },
+  {
+    "opportunity_id": "OPP00183",
+    "client_id": "C000904",
+    "name": "Meridian Group 904 - Enterprise Deal",
+    "deal_value": 31760672,
+    "stage": "Proposal",
+    "expected_close_date": "2023-12-24",
+    "probability": 75
+  },
+  {
+    "opportunity_id": "OPP00184",
+    "client_id": "C004474",
+    "name": "Summit Networks 4474 - Enterprise Deal",
+    "deal_value": 9061870,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-06-14",
+    "probability": 43
+  },
+  {
+    "opportunity_id": "OPP00185",
+    "client_id": "C001398",
+    "name": "Bluewave Industries 1398 - Enterprise Deal",
+    "deal_value": 29773570,
+    "stage": "Qualification",
+    "expected_close_date": "2025-08-01",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00186",
+    "client_id": "C000239",
+    "name": "Evergreen Group 239 - Enterprise Deal",
+    "deal_value": 17859189,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-10-30",
+    "probability": 88
+  },
+  {
+    "opportunity_id": "OPP00187",
+    "client_id": "C000750",
+    "name": "Meridian Group 750 - Enterprise Deal",
+    "deal_value": 11894837,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-11-11",
+    "probability": 87
+  },
+  {
+    "opportunity_id": "OPP00188",
+    "client_id": "C004632",
+    "name": "Summit Industries 4632 - Enterprise Deal",
+    "deal_value": 25102930,
+    "stage": "Qualification",
+    "expected_close_date": "2022-11-27",
+    "probability": 23
+  },
+  {
+    "opportunity_id": "OPP00189",
+    "client_id": "C003911",
+    "name": "Summit Holdings 3911 - Enterprise Deal",
+    "deal_value": 20622039,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-07-19",
+    "probability": 66
+  },
+  {
+    "opportunity_id": "OPP00190",
+    "client_id": "C003066",
+    "name": "Nexus Group 3066 - Enterprise Deal",
+    "deal_value": 28535101,
+    "stage": "Proposal",
+    "expected_close_date": "2024-03-12",
+    "probability": 53
+  },
+  {
+    "opportunity_id": "OPP00191",
+    "client_id": "C001017",
+    "name": "Pioneer Holdings 1017 - Enterprise Deal",
+    "deal_value": 33903208,
+    "stage": "Proposal",
+    "expected_close_date": "2026-05-24",
+    "probability": 70
+  },
+  {
+    "opportunity_id": "OPP00192",
+    "client_id": "C000194",
+    "name": "Pioneer Technologies 194 - Enterprise Deal",
+    "deal_value": 20438165,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-03-28",
+    "probability": 30
+  },
+  {
+    "opportunity_id": "OPP00193",
+    "client_id": "C001580",
+    "name": "Meridian Enterprises 1580 - Enterprise Deal",
+    "deal_value": 30510452,
+    "stage": "Qualification",
+    "expected_close_date": "2025-09-05",
+    "probability": 30
+  },
+  {
+    "opportunity_id": "OPP00194",
+    "client_id": "C002972",
+    "name": "Evergreen Systems 2972 - Enterprise Deal",
+    "deal_value": 1618114,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-05-29",
+    "probability": 75
+  },
+  {
+    "opportunity_id": "OPP00195",
+    "client_id": "C001518",
+    "name": "Meridian Enterprises 1518 - Enterprise Deal",
+    "deal_value": 7546634,
+    "stage": "Proposal",
+    "expected_close_date": "2022-01-16",
+    "probability": 38
+  },
+  {
+    "opportunity_id": "OPP00196",
+    "client_id": "C003016",
+    "name": "Apex Industries 3016 - Enterprise Deal",
+    "deal_value": 34619606,
+    "stage": "Qualification",
+    "expected_close_date": "2026-05-18",
+    "probability": 40
+  },
+  {
+    "opportunity_id": "OPP00197",
+    "client_id": "C003642",
+    "name": "Brightpath Industries 3642 - Enterprise Deal",
+    "deal_value": 41650264,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-06-19",
+    "probability": 89
+  },
+  {
+    "opportunity_id": "OPP00198",
+    "client_id": "C003544",
+    "name": "Silverline Networks 3544 - Enterprise Deal",
+    "deal_value": 42646353,
+    "stage": "Proposal",
+    "expected_close_date": "2025-12-09",
+    "probability": 43
+  },
+  {
+    "opportunity_id": "OPP00199",
+    "client_id": "C003067",
+    "name": "Bluewave Industries 3067 - Enterprise Deal",
+    "deal_value": 10155584,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-03-06",
+    "probability": 56
+  },
+  {
+    "opportunity_id": "OPP00200",
+    "client_id": "C002967",
+    "name": "Orion Technologies 2967 - Enterprise Deal",
+    "deal_value": 34085590,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-08-12",
+    "probability": 32
+  },
+  {
+    "opportunity_id": "OPP00201",
+    "client_id": "C001909",
+    "name": "Pioneer Industries 1909 - Enterprise Deal",
+    "deal_value": 24477878,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-05-10",
+    "probability": 82
+  },
+  {
+    "opportunity_id": "OPP00202",
+    "client_id": "C004202",
+    "name": "Atlas Group 4202 - Enterprise Deal",
+    "deal_value": 34823984,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-05-08",
+    "probability": 55
+  },
+  {
+    "opportunity_id": "OPP00203",
+    "client_id": "C001283",
+    "name": "Global Group 1283 - Enterprise Deal",
+    "deal_value": 11474967,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-11-16",
+    "probability": 88
+  },
+  {
+    "opportunity_id": "OPP00204",
+    "client_id": "C003596",
+    "name": "Vertex Networks 3596 - Enterprise Deal",
+    "deal_value": 32486660,
+    "stage": "Qualification",
+    "expected_close_date": "2023-01-08",
+    "probability": 56
+  },
+  {
+    "opportunity_id": "OPP00205",
+    "client_id": "C004795",
+    "name": "Quantum Holdings 4795 - Enterprise Deal",
+    "deal_value": 37101374,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-12-29",
+    "probability": 81
+  },
+  {
+    "opportunity_id": "OPP00206",
+    "client_id": "C002619",
+    "name": "Bluewave Networks 2619 - Enterprise Deal",
+    "deal_value": 21195404,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-10-06",
+    "probability": 30
+  },
+  {
+    "opportunity_id": "OPP00207",
+    "client_id": "C000312",
+    "name": "Vertex Networks 312 - Enterprise Deal",
+    "deal_value": 21668905,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-02-01",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00208",
+    "client_id": "C003705",
+    "name": "Quantum Systems 3705 - Enterprise Deal",
+    "deal_value": 12031250,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-08-15",
+    "probability": 33
+  },
+  {
+    "opportunity_id": "OPP00209",
+    "client_id": "C004919",
+    "name": "Evergreen Solutions 4919 - Enterprise Deal",
+    "deal_value": 33920754,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-04-03",
+    "probability": 67
+  },
+  {
+    "opportunity_id": "OPP00210",
+    "client_id": "C001953",
+    "name": "Atlas Solutions 1953 - Enterprise Deal",
+    "deal_value": 16774491,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-10-16",
+    "probability": 40
+  },
+  {
+    "opportunity_id": "OPP00211",
+    "client_id": "C003736",
+    "name": "Meridian Enterprises 3736 - Enterprise Deal",
+    "deal_value": 2019375,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-03-09",
+    "probability": 37
+  },
+  {
+    "opportunity_id": "OPP00212",
+    "client_id": "C001198",
+    "name": "Quantum Systems 1198 - Enterprise Deal",
+    "deal_value": 13931152,
+    "stage": "Qualification",
+    "expected_close_date": "2022-01-08",
+    "probability": 90
+  },
+  {
+    "opportunity_id": "OPP00213",
+    "client_id": "C000609",
+    "name": "Pioneer Group 609 - Enterprise Deal",
+    "deal_value": 29657062,
+    "stage": "Qualification",
+    "expected_close_date": "2025-05-31",
+    "probability": 55
+  },
+  {
+    "opportunity_id": "OPP00214",
+    "client_id": "C002917",
+    "name": "Global Solutions 2917 - Enterprise Deal",
+    "deal_value": 32110715,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-01-22",
+    "probability": 26
+  },
+  {
+    "opportunity_id": "OPP00215",
+    "client_id": "C004878",
+    "name": "Meridian Holdings 4878 - Enterprise Deal",
+    "deal_value": 25211569,
+    "stage": "Qualification",
+    "expected_close_date": "2024-03-15",
+    "probability": 62
+  },
+  {
+    "opportunity_id": "OPP00216",
+    "client_id": "C001035",
+    "name": "Northstar Solutions 1035 - Enterprise Deal",
+    "deal_value": 4835690,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-11-15",
+    "probability": 64
+  },
+  {
+    "opportunity_id": "OPP00217",
+    "client_id": "C003873",
+    "name": "Bluewave Enterprises 3873 - Enterprise Deal",
+    "deal_value": 18215966,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-02-22",
+    "probability": 58
+  },
+  {
+    "opportunity_id": "OPP00218",
+    "client_id": "C001681",
+    "name": "Summit Systems 1681 - Enterprise Deal",
+    "deal_value": 33441170,
+    "stage": "Negotiation",
+    "expected_close_date": "2026-07-31",
+    "probability": 72
+  },
+  {
+    "opportunity_id": "OPP00219",
+    "client_id": "C000418",
+    "name": "Atlas Networks 418 - Enterprise Deal",
+    "deal_value": 15989096,
+    "stage": "Qualification",
+    "expected_close_date": "2023-03-12",
+    "probability": 62
+  },
+  {
+    "opportunity_id": "OPP00220",
+    "client_id": "C003221",
+    "name": "Quantum Enterprises 3221 - Enterprise Deal",
+    "deal_value": 16430381,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-05-25",
+    "probability": 95
+  },
+  {
+    "opportunity_id": "OPP00221",
+    "client_id": "C000442",
+    "name": "Global Group 442 - Enterprise Deal",
+    "deal_value": 8654625,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-07-06",
+    "probability": 75
+  },
+  {
+    "opportunity_id": "OPP00222",
+    "client_id": "C003728",
+    "name": "Evergreen Enterprises 3728 - Enterprise Deal",
+    "deal_value": 7922496,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-11-15",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00223",
+    "client_id": "C002113",
+    "name": "Vertex Systems 2113 - Enterprise Deal",
+    "deal_value": 1432743,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-04-09",
+    "probability": 18
+  },
+  {
+    "opportunity_id": "OPP00224",
+    "client_id": "C004354",
+    "name": "Vertex Systems 4354 - Enterprise Deal",
+    "deal_value": 42164195,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-04-12",
+    "probability": 52
+  },
+  {
+    "opportunity_id": "OPP00225",
+    "client_id": "C004475",
+    "name": "Brightpath Solutions 4475 - Enterprise Deal",
+    "deal_value": 21961834,
+    "stage": "Proposal",
+    "expected_close_date": "2023-01-17",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00226",
+    "client_id": "C004213",
+    "name": "Silverline Enterprises 4213 - Enterprise Deal",
+    "deal_value": 42962941,
+    "stage": "Closed Won",
+    "expected_close_date": "2024-03-10",
+    "probability": 25
+  },
+  {
+    "opportunity_id": "OPP00227",
+    "client_id": "C003655",
+    "name": "Summit Systems 3655 - Enterprise Deal",
+    "deal_value": 10628599,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-07-13",
+    "probability": 63
+  },
+  {
+    "opportunity_id": "OPP00228",
+    "client_id": "C000475",
+    "name": "Summit Systems 475 - Enterprise Deal",
+    "deal_value": 800991,
+    "stage": "Proposal",
+    "expected_close_date": "2023-08-26",
+    "probability": 21
+  },
+  {
+    "opportunity_id": "OPP00229",
+    "client_id": "C000001",
+    "name": "Gringotts Bank - Enterprise Deal",
+    "deal_value": 25177527,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-06-19",
+    "probability": 81
+  },
+  {
+    "opportunity_id": "OPP00230",
+    "client_id": "C001414",
+    "name": "Meridian Systems 1414 - Enterprise Deal",
+    "deal_value": 35542734,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-02-27",
+    "probability": 40
+  },
+  {
+    "opportunity_id": "OPP00231",
+    "client_id": "C003056",
+    "name": "Pioneer Group 3056 - Enterprise Deal",
+    "deal_value": 6055577,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-06-26",
+    "probability": 85
+  },
+  {
+    "opportunity_id": "OPP00232",
+    "client_id": "C004820",
+    "name": "Vertex Networks 4820 - Enterprise Deal",
+    "deal_value": 18168336,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-06-30",
+    "probability": 43
+  },
+  {
+    "opportunity_id": "OPP00233",
+    "client_id": "C002775",
+    "name": "Meridian Networks 2775 - Enterprise Deal",
+    "deal_value": 1112981,
+    "stage": "Qualification",
+    "expected_close_date": "2025-05-21",
+    "probability": 71
+  },
+  {
+    "opportunity_id": "OPP00234",
+    "client_id": "C000408",
+    "name": "Northstar Technologies 408 - Enterprise Deal",
+    "deal_value": 28771657,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-09-15",
+    "probability": 43
+  },
+  {
+    "opportunity_id": "OPP00235",
+    "client_id": "C000413",
+    "name": "Bluewave Enterprises 413 - Enterprise Deal",
+    "deal_value": 46549778,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-09-13",
+    "probability": 19
+  },
+  {
+    "opportunity_id": "OPP00236",
+    "client_id": "C001423",
+    "name": "Meridian Holdings 1423 - Enterprise Deal",
+    "deal_value": 45771166,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-04-14",
+    "probability": 46
+  },
+  {
+    "opportunity_id": "OPP00237",
+    "client_id": "C003425",
+    "name": "Vertex Networks 3425 - Enterprise Deal",
+    "deal_value": 7238848,
+    "stage": "Qualification",
+    "expected_close_date": "2023-10-28",
+    "probability": 52
+  },
+  {
+    "opportunity_id": "OPP00238",
+    "client_id": "C002740",
+    "name": "Vertex Enterprises 2740 - Enterprise Deal",
+    "deal_value": 12339473,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-07-13",
+    "probability": 13
+  },
+  {
+    "opportunity_id": "OPP00239",
+    "client_id": "C001127",
+    "name": "Orion Solutions 1127 - Enterprise Deal",
+    "deal_value": 29578891,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-07-13",
+    "probability": 33
+  },
+  {
+    "opportunity_id": "OPP00240",
+    "client_id": "C000441",
+    "name": "Vertex Technologies 441 - Enterprise Deal",
+    "deal_value": 7720041,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-02-05",
+    "probability": 18
+  },
+  {
+    "opportunity_id": "OPP00241",
+    "client_id": "C000939",
+    "name": "Bluewave Systems 939 - Enterprise Deal",
+    "deal_value": 15474816,
+    "stage": "Qualification",
+    "expected_close_date": "2024-11-18",
+    "probability": 93
+  },
+  {
+    "opportunity_id": "OPP00242",
+    "client_id": "C001871",
+    "name": "Brightpath Solutions 1871 - Enterprise Deal",
+    "deal_value": 39997098,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-01-26",
+    "probability": 24
+  },
+  {
+    "opportunity_id": "OPP00243",
+    "client_id": "C000611",
+    "name": "Evergreen Group 611 - Enterprise Deal",
+    "deal_value": 29199095,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-10-25",
+    "probability": 91
+  },
+  {
+    "opportunity_id": "OPP00244",
+    "client_id": "C001011",
+    "name": "Meridian Industries 1011 - Enterprise Deal",
+    "deal_value": 23746848,
+    "stage": "Proposal",
+    "expected_close_date": "2022-10-28",
+    "probability": 36
+  },
+  {
+    "opportunity_id": "OPP00245",
+    "client_id": "C002154",
+    "name": "Pioneer Solutions 2154 - Enterprise Deal",
+    "deal_value": 22072570,
+    "stage": "Qualification",
+    "expected_close_date": "2026-08-31",
+    "probability": 80
+  },
+  {
+    "opportunity_id": "OPP00246",
+    "client_id": "C004627",
+    "name": "Vertex Networks 4627 - Enterprise Deal",
+    "deal_value": 28461751,
+    "stage": "Qualification",
+    "expected_close_date": "2025-11-08",
+    "probability": 71
+  },
+  {
+    "opportunity_id": "OPP00247",
+    "client_id": "C000615",
+    "name": "Orion Enterprises 615 - Enterprise Deal",
+    "deal_value": 49878403,
+    "stage": "Proposal",
+    "expected_close_date": "2024-09-26",
+    "probability": 59
+  },
+  {
+    "opportunity_id": "OPP00248",
+    "client_id": "C003139",
+    "name": "Quantum Systems 3139 - Enterprise Deal",
+    "deal_value": 31475785,
+    "stage": "Qualification",
+    "expected_close_date": "2025-09-08",
+    "probability": 81
+  },
+  {
+    "opportunity_id": "OPP00249",
+    "client_id": "C000505",
+    "name": "Apex Technologies 505 - Enterprise Deal",
+    "deal_value": 25872642,
+    "stage": "Qualification",
+    "expected_close_date": "2024-05-26",
+    "probability": 16
+  },
+  {
+    "opportunity_id": "OPP00250",
+    "client_id": "C002814",
+    "name": "Meridian Solutions 2814 - Enterprise Deal",
+    "deal_value": 48210520,
+    "stage": "Qualification",
+    "expected_close_date": "2025-12-28",
+    "probability": 63
+  },
+  {
+    "opportunity_id": "OPP00251",
+    "client_id": "C002374",
+    "name": "Northstar Solutions 2374 - Enterprise Deal",
+    "deal_value": 1977507,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-07-15",
+    "probability": 21
+  },
+  {
+    "opportunity_id": "OPP00252",
+    "client_id": "C004427",
+    "name": "Evergreen Networks 4427 - Enterprise Deal",
+    "deal_value": 15475460,
+    "stage": "Proposal",
+    "expected_close_date": "2025-02-03",
+    "probability": 45
+  },
+  {
+    "opportunity_id": "OPP00253",
+    "client_id": "C000181",
+    "name": "Atlas Technologies 181 - Enterprise Deal",
+    "deal_value": 46924787,
+    "stage": "Qualification",
+    "expected_close_date": "2025-09-12",
+    "probability": 47
+  },
+  {
+    "opportunity_id": "OPP00254",
+    "client_id": "C002298",
+    "name": "Atlas Enterprises 2298 - Enterprise Deal",
+    "deal_value": 2831521,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-06-24",
+    "probability": 12
+  },
+  {
+    "opportunity_id": "OPP00255",
+    "client_id": "C002240",
+    "name": "Northstar Enterprises 2240 - Enterprise Deal",
+    "deal_value": 13665467,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-03-03",
+    "probability": 34
+  },
+  {
+    "opportunity_id": "OPP00256",
+    "client_id": "C002632",
+    "name": "Brightpath Systems 2632 - Enterprise Deal",
+    "deal_value": 15207638,
+    "stage": "Qualification",
+    "expected_close_date": "2024-07-19",
+    "probability": 34
+  },
+  {
+    "opportunity_id": "OPP00257",
+    "client_id": "C001200",
+    "name": "Atlas Systems 1200 - Enterprise Deal",
+    "deal_value": 19613488,
+    "stage": "Closed Won",
+    "expected_close_date": "2022-08-12",
+    "probability": 54
+  },
+  {
+    "opportunity_id": "OPP00258",
+    "client_id": "C002936",
+    "name": "Nexus Holdings 2936 - Enterprise Deal",
+    "deal_value": 10589355,
+    "stage": "Proposal",
+    "expected_close_date": "2023-08-18",
+    "probability": 93
+  },
+  {
+    "opportunity_id": "OPP00259",
+    "client_id": "C000658",
+    "name": "Apex Systems 658 - Enterprise Deal",
+    "deal_value": 4577612,
+    "stage": "Proposal",
+    "expected_close_date": "2023-06-18",
+    "probability": 20
+  },
+  {
+    "opportunity_id": "OPP00260",
+    "client_id": "C002405",
+    "name": "Quantum Group 2405 - Enterprise Deal",
+    "deal_value": 37157829,
+    "stage": "Qualification",
+    "expected_close_date": "2022-10-11",
+    "probability": 63
+  },
+  {
+    "opportunity_id": "OPP00261",
+    "client_id": "C004499",
+    "name": "Evergreen Group 4499 - Enterprise Deal",
+    "deal_value": 38105396,
+    "stage": "Proposal",
+    "expected_close_date": "2026-11-24",
+    "probability": 59
+  },
+  {
+    "opportunity_id": "OPP00262",
+    "client_id": "C003031",
+    "name": "Pioneer Group 3031 - Enterprise Deal",
+    "deal_value": 36307140,
+    "stage": "Proposal",
+    "expected_close_date": "2023-11-03",
+    "probability": 91
+  },
+  {
+    "opportunity_id": "OPP00263",
+    "client_id": "C001430",
+    "name": "Quantum Technologies 1430 - Enterprise Deal",
+    "deal_value": 31756706,
+    "stage": "Proposal",
+    "expected_close_date": "2025-01-04",
+    "probability": 36
+  },
+  {
+    "opportunity_id": "OPP00264",
+    "client_id": "C003359",
+    "name": "Nexus Solutions 3359 - Enterprise Deal",
+    "deal_value": 33694817,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-10-26",
+    "probability": 62
+  },
+  {
+    "opportunity_id": "OPP00265",
+    "client_id": "C000221",
+    "name": "Global Group 221 - Enterprise Deal",
+    "deal_value": 48141150,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-06-04",
+    "probability": 44
+  },
+  {
+    "opportunity_id": "OPP00266",
+    "client_id": "C002663",
+    "name": "Northstar Holdings 2663 - Enterprise Deal",
+    "deal_value": 27323484,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-07-12",
+    "probability": 45
+  },
+  {
+    "opportunity_id": "OPP00267",
+    "client_id": "C003597",
+    "name": "Evergreen Industries 3597 - Enterprise Deal",
+    "deal_value": 3565417,
+    "stage": "Closed Lost",
+    "expected_close_date": "2026-10-12",
+    "probability": 37
+  },
+  {
+    "opportunity_id": "OPP00268",
+    "client_id": "C000661",
+    "name": "Pioneer Holdings 661 - Enterprise Deal",
+    "deal_value": 41674559,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-10-03",
+    "probability": 82
+  },
+  {
+    "opportunity_id": "OPP00269",
+    "client_id": "C004832",
+    "name": "Northstar Industries 4832 - Enterprise Deal",
+    "deal_value": 28886528,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-03-03",
+    "probability": 23
+  },
+  {
+    "opportunity_id": "OPP00270",
+    "client_id": "C001479",
+    "name": "Bluewave Technologies 1479 - Enterprise Deal",
+    "deal_value": 42522160,
+    "stage": "Proposal",
+    "expected_close_date": "2025-05-02",
+    "probability": 42
+  },
+  {
+    "opportunity_id": "OPP00271",
+    "client_id": "C002104",
+    "name": "Apex Networks 2104 - Enterprise Deal",
+    "deal_value": 43604356,
+    "stage": "Closed Lost",
+    "expected_close_date": "2023-06-07",
+    "probability": 88
+  },
+  {
+    "opportunity_id": "OPP00272",
+    "client_id": "C001784",
+    "name": "Vertex Solutions 1784 - Enterprise Deal",
+    "deal_value": 432143,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-08-28",
+    "probability": 80
+  },
+  {
+    "opportunity_id": "OPP00273",
+    "client_id": "C002531",
+    "name": "Evergreen Networks 2531 - Enterprise Deal",
+    "deal_value": 22170765,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-10-23",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00274",
+    "client_id": "C002149",
+    "name": "Quantum Group 2149 - Enterprise Deal",
+    "deal_value": 16907237,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-08-26",
+    "probability": 17
+  },
+  {
+    "opportunity_id": "OPP00275",
+    "client_id": "C001382",
+    "name": "Global Networks 1382 - Enterprise Deal",
+    "deal_value": 15794184,
+    "stage": "Qualification",
+    "expected_close_date": "2024-09-10",
+    "probability": 70
+  },
+  {
+    "opportunity_id": "OPP00276",
+    "client_id": "C000939",
+    "name": "Bluewave Systems 939 - Enterprise Deal",
+    "deal_value": 20875552,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-08-15",
+    "probability": 52
+  },
+  {
+    "opportunity_id": "OPP00277",
+    "client_id": "C000260",
+    "name": "Silverline Technologies 260 - Enterprise Deal",
+    "deal_value": 43962362,
+    "stage": "Proposal",
+    "expected_close_date": "2025-02-13",
+    "probability": 64
+  },
+  {
+    "opportunity_id": "OPP00278",
+    "client_id": "C000108",
+    "name": "Summit Networks 108 - Enterprise Deal",
+    "deal_value": 5137328,
+    "stage": "Qualification",
+    "expected_close_date": "2024-11-05",
+    "probability": 41
+  },
+  {
+    "opportunity_id": "OPP00279",
+    "client_id": "C003642",
+    "name": "Brightpath Industries 3642 - Enterprise Deal",
+    "deal_value": 27519878,
+    "stage": "Closed Lost",
+    "expected_close_date": "2022-05-18",
+    "probability": 14
+  },
+  {
+    "opportunity_id": "OPP00280",
+    "client_id": "C004184",
+    "name": "Atlas Industries 4184 - Enterprise Deal",
+    "deal_value": 4979331,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-12-28",
+    "probability": 86
+  },
+  {
+    "opportunity_id": "OPP00281",
+    "client_id": "C004422",
+    "name": "Nexus Industries 4422 - Enterprise Deal",
+    "deal_value": 6629588,
+    "stage": "Proposal",
+    "expected_close_date": "2024-08-26",
+    "probability": 77
+  },
+  {
+    "opportunity_id": "OPP00282",
+    "client_id": "C000451",
+    "name": "Evergreen Systems 451 - Enterprise Deal",
+    "deal_value": 7652337,
+    "stage": "Qualification",
+    "expected_close_date": "2022-04-01",
+    "probability": 46
+  },
+  {
+    "opportunity_id": "OPP00283",
+    "client_id": "C003761",
+    "name": "Orion Holdings 3761 - Enterprise Deal",
+    "deal_value": 319321,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-09-02",
+    "probability": 92
+  },
+  {
+    "opportunity_id": "OPP00284",
+    "client_id": "C002193",
+    "name": "Pioneer Enterprises 2193 - Enterprise Deal",
+    "deal_value": 18699698,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-06-07",
+    "probability": 50
+  },
+  {
+    "opportunity_id": "OPP00285",
+    "client_id": "C001887",
+    "name": "Global Systems 1887 - Enterprise Deal",
+    "deal_value": 45314096,
+    "stage": "Proposal",
+    "expected_close_date": "2023-12-16",
+    "probability": 61
+  },
+  {
+    "opportunity_id": "OPP00286",
+    "client_id": "C003850",
+    "name": "Apex Holdings 3850 - Enterprise Deal",
+    "deal_value": 9084066,
+    "stage": "Qualification",
+    "expected_close_date": "2026-08-22",
+    "probability": 18
+  },
+  {
+    "opportunity_id": "OPP00287",
+    "client_id": "C004611",
+    "name": "Quantum Solutions 4611 - Enterprise Deal",
+    "deal_value": 45753570,
+    "stage": "Negotiation",
+    "expected_close_date": "2022-06-05",
+    "probability": 21
+  },
+  {
+    "opportunity_id": "OPP00288",
+    "client_id": "C000063",
+    "name": "Evergreen Industries 63 - Enterprise Deal",
+    "deal_value": 38235632,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-01-12",
+    "probability": 26
+  },
+  {
+    "opportunity_id": "OPP00289",
+    "client_id": "C003294",
+    "name": "Evergreen Enterprises 3294 - Enterprise Deal",
+    "deal_value": 23829665,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-08-03",
+    "probability": 26
+  },
+  {
+    "opportunity_id": "OPP00290",
+    "client_id": "C000581",
+    "name": "Evergreen Holdings 581 - Enterprise Deal",
+    "deal_value": 27386414,
+    "stage": "Negotiation",
+    "expected_close_date": "2024-01-01",
+    "probability": 21
+  },
+  {
+    "opportunity_id": "OPP00291",
+    "client_id": "C002458",
+    "name": "Orion Enterprises 2458 - Enterprise Deal",
+    "deal_value": 29201271,
+    "stage": "Proposal",
+    "expected_close_date": "2025-10-25",
+    "probability": 11
+  },
+  {
+    "opportunity_id": "OPP00292",
+    "client_id": "C000002",
+    "name": "Cyberdyne Systems - Enterprise Deal",
+    "deal_value": 561688,
+    "stage": "Closed Lost",
+    "expected_close_date": "2024-11-15",
+    "probability": 79
+  },
+  {
+    "opportunity_id": "OPP00293",
+    "client_id": "C004269",
+    "name": "Brightpath Group 4269 - Enterprise Deal",
+    "deal_value": 43904982,
+    "stage": "Closed Won",
+    "expected_close_date": "2025-08-08",
+    "probability": 63
+  },
+  {
+    "opportunity_id": "OPP00294",
+    "client_id": "C002445",
+    "name": "Quantum Enterprises 2445 - Enterprise Deal",
+    "deal_value": 7267976,
+    "stage": "Negotiation",
+    "expected_close_date": "2023-05-07",
+    "probability": 68
+  },
+  {
+    "opportunity_id": "OPP00295",
+    "client_id": "C003648",
+    "name": "Orion Group 3648 - Enterprise Deal",
+    "deal_value": 11210734,
+    "stage": "Proposal",
+    "expected_close_date": "2023-01-02",
+    "probability": 74
+  },
+  {
+    "opportunity_id": "OPP00296",
+    "client_id": "C003021",
+    "name": "Pioneer Technologies 3021 - Enterprise Deal",
+    "deal_value": 21972992,
+    "stage": "Closed Won",
+    "expected_close_date": "2026-06-04",
+    "probability": 84
+  },
+  {
+    "opportunity_id": "OPP00297",
+    "client_id": "C001556",
+    "name": "Pioneer Networks 1556 - Enterprise Deal",
+    "deal_value": 5346763,
+    "stage": "Negotiation",
+    "expected_close_date": "2025-02-28",
+    "probability": 39
+  },
+  {
+    "opportunity_id": "OPP00298",
+    "client_id": "C002909",
+    "name": "Meridian Systems 2909 - Enterprise Deal",
+    "deal_value": 19383117,
+    "stage": "Closed Lost",
+    "expected_close_date": "2025-02-17",
+    "probability": 19
+  },
+  {
+    "opportunity_id": "OPP00299",
+    "client_id": "C000368",
+    "name": "Brightpath Industries 368 - Enterprise Deal",
+    "deal_value": 48492265,
+    "stage": "Closed Won",
+    "expected_close_date": "2023-02-16",
+    "probability": 28
+  },
+  {
+    "opportunity_id": "OPP00300",
+    "client_id": "C003797",
+    "name": "Brightpath Holdings 3797 - Enterprise Deal",
+    "deal_value": 28030028,
+    "stage": "Qualification",
+    "expected_close_date": "2025-04-25",
+    "probability": 87
+  }
+]

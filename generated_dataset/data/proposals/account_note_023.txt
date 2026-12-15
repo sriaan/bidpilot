@@ -1,0 +1,16 @@
+CLIENT: Brightpath Holdings 2782
+CLIENT ID: C002782
+INDUSTRY: Energy
+DOCUMENT TYPE: Account Review
+
+This is a synthetic account review for demonstration purposes.
+
+Account status: Active
+Annual revenue: 2688029207
+
+The account team should review the client's commercial
+requirements, operational risks, service history,
+and current contract status before making commitments.
+
+This document is synthetic demo data and is not a
+real customer agreement.

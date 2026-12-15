@@ -1,0 +1,36 @@
+{
+  "duplicate_name_records": [
+    {
+      "client_id": "C004900",
+      "client_name": "Northstar Networks",
+      "country": "India"
+    },
+    {
+      "client_id": "C004901",
+      "client_name": "Northstar Networks",
+      "country": "USA"
+    }
+  ],
+  "missing_revenue_client": {
+    "client_id": "C000004",
+    "client_name": "Pioneer Industries 4",
+    "industry": "Healthcare",
+    "annual_revenue": null,
+    "status": "Active",
+    "risk_level": "Low",
+    "account_manager": "EMP0280",
+    "country": "India",
+    "contract_start": "2025-04-24",
+    "parent_client": null
+  },
+  "conflicting_discount": {
+    "historical_discount": 12,
+    "current_pricing_must_be_checked": true
+  },
+  "expired_policy": {
+    "policy_id": "POL-OLD-001",
+    "status": "Expired",
+    "valid_until": "2023-12-31",
+    "instruction": "Do not treat as current policy"
+  }
+}

@@ -1,0 +1,16 @@
+CLIENT: Orion Holdings 1740
+CLIENT ID: C001740
+INDUSTRY: Retail
+DOCUMENT TYPE: Account Review
+
+This is a synthetic account review for demonstration purposes.
+
+Account status: Active
+Annual revenue: 18608719
+
+The account team should review the client's commercial
+requirements, operational risks, service history,
+and current contract status before making commitments.
+
+This document is synthetic demo data and is not a
+real customer agreement.

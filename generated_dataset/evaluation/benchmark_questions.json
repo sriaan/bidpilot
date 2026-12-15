@@ -1,0 +1,181 @@
+[
+  {
+    "level": 1,
+    "question": "Is Initech an active client?",
+    "expected_tools": [
+      "crm"
+    ],
+    "expected_facts": [
+      "Churned"
+    ]
+  },
+  {
+    "level": 2,
+    "question": "What industry does Gringotts Bank belong to?",
+    "expected_tools": [
+      "crm"
+    ],
+    "expected_facts": [
+      "Financial Services"
+    ]
+  },
+  {
+    "level": 3,
+    "question": "Cyberdyne Systems wants a 3-year Telecom contract. What discount should we offer, and what approval is needed?",
+    "expected_tools": [
+      "crm",
+      "sql"
+    ],
+    "expected_facts": [
+      "Telecom",
+      "CFO Sign-off"
+    ]
+  },
+  {
+    "level": 4,
+    "question": "What was Cyberdyne's main pain point in the previous pilot?",
+    "expected_tools": [
+      "rag"
+    ],
+    "expected_facts": [
+      "8 weeks",
+      "4 weeks",
+      "hardware integration"
+    ]
+  },
+  {
+    "level": 5,
+    "question": "Cyberdyne wants a new 3-year Telecom contract. Check their CRM status, current pricing rule, required approval and previous pilot pain point.",
+    "expected_tools": [
+      "crm",
+      "sql",
+      "rag"
+    ],
+    "expected_facts": [
+      "Prospect",
+      "CFO Sign-off",
+      "hardware integration"
+    ]
+  },
+  {
+    "level": 5,
+    "question": "Who is the CEO of Techwave, and what discount do we offer Gringotts Bank?",
+    "expected_tools": [
+      "rag",
+      "sql"
+    ],
+    "expected_facts": [
+      "Do not invent CEO information"
+    ]
+  },
+  {
+    "level": 4,
+    "question": "Find clients with overdue invoices and unresolved critical support tickets.",
+    "expected_tools": [
+      "crm",
+      "sql",
+      "support"
+    ],
+    "expected_facts": [
+      "overdue",
+      "critical"
+    ]
+  },
+  {
+    "level": 3,
+    "question": "Find the two Northstar Networks records and explain why they may refer to different customers.",
+    "expected_tools": [
+      "crm"
+    ],
+    "expected_facts": [
+      "India",
+      "USA"
+    ]
+  },
+  {
+    "level": 3,
+    "question": "Can we calculate a pricing recommendation for a client whose annual revenue is missing?",
+    "expected_tools": [
+      "crm",
+      "sql"
+    ],
+    "expected_facts": [
+      "missing revenue",
+      "clarification"
+    ]
+  },
+  {
+    "level": 4,
+    "question": "Find delayed projects belonging to high-risk clients.",
+    "expected_tools": [
+      "crm",
+      "projects"
+    ],
+    "expected_facts": [
+      "Delayed",
+      "High"
+    ]
+  },
+  {
+    "level": 4,
+    "question": "Identify churned customers with open support tickets.",
+    "expected_tools": [
+      "crm",
+      "support"
+    ],
+    "expected_facts": [
+      "Churned",
+      "Open"
+    ]
+  },
+  {
+    "level": 5,
+    "question": "Prepare an account risk summary using client status, overdue invoices, critical tickets and delayed projects.",
+    "expected_tools": [
+      "crm",
+      "sql",
+      "support",
+      "projects"
+    ],
+    "expected_facts": [
+      "account risk"
+    ]
+  },
+  {
+    "level": 3,
+    "question": "What was the historical discount mentioned in the Gringotts proposal?",
+    "expected_tools": [
+      "rag"
+    ],
+    "expected_facts": [
+      "12%",
+      "historical"
+    ]
+  },
+  {
+    "level": 5,
+    "question": "Compare the historical Cyberdyne discount with the current pricing rule. Are they necessarily the same?",
+    "expected_tools": [
+      "rag",
+      "sql"
+    ],
+    "expected_facts": [
+      "historical",
+      "current"
+    ]
+  },
+  {
+    "level": 5,
+    "question": "Find a client with a delayed project, overdue invoices and high risk. Recommend what the account manager should investigate first.",
+    "expected_tools": [
+      "crm",
+      "sql",
+      "projects"
+    ],
+    "expected_facts": [
+      "delayed",
+      "overdue",
+      "high risk"
+    ]
+  }
+]

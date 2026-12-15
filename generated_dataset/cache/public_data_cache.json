@@ -1,0 +1,76 @@
+{
+  "sec:microsoft corp": {
+    "fetched_at": "2026-12-15T07:25:19+00:00",
+    "data": {
+      "found": true,
+      "company": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "cik": 789019,
+      "fiscal_year_end": "2026-06-30",
+      "revenue_usd": 331839000000,
+      "revenue_prior_year_usd": 281724000000,
+      "revenue_growth_pct": 17.79,
+      "net_income_usd": 133749000000,
+      "net_margin_pct": 40.31,
+      "total_assets_usd": 758376000000,
+      "total_liabilities_usd": 315989000000,
+      "liabilities_to_assets_pct": 41.67,
+      "source": "SEC EDGAR XBRL company facts (public data)"
+    }
+  },
+  "sec:microsoft": {
+    "fetched_at": "2026-12-15T07:25:19+00:00",
+    "data": {
+      "found": true,
+      "company": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "cik": 789019,
+      "fiscal_year_end": "2026-06-30",
+      "revenue_usd": 331839000000,
+      "revenue_prior_year_usd": 281724000000,
+      "revenue_growth_pct": 17.79,
+      "net_income_usd": 133749000000,
+      "net_margin_pct": 40.31,
+      "total_assets_usd": 758376000000,
+      "total_liabilities_usd": 315989000000,
+      "liabilities_to_assets_pct": 41.67,
+      "source": "SEC EDGAR XBRL company facts (public data)"
+    }
+  },
+  "sec:msft": {
+    "fetched_at": "2026-12-15T07:25:19+00:00",
+    "data": {
+      "found": true,
+      "company": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "cik": 789019,
+      "fiscal_year_end": "2026-06-30",
+      "revenue_usd": 331839000000,
+      "revenue_prior_year_usd": 281724000000,
+      "revenue_growth_pct": 17.79,
+      "net_income_usd": 133749000000,
+      "net_margin_pct": 40.31,
+      "total_assets_usd": 758376000000,
+      "total_liabilities_usd": 315989000000,
+      "liabilities_to_assets_pct": 41.67,
+      "source": "SEC EDGAR XBRL company facts (public data)"
+    }
+  },
+  "wb:IN": {
+    "fetched_at": "2026-12-15T06:43:48+00:00",
+    "data": {
+      "found": true,
+      "country": "India",
+      "iso_code": "IN",
+      "source": "World Bank Open Data (public data)",
+      "gdp_growth_pct": {
+        "year": "2025",
+        "value": 7.57
+      },
+      "inflation_pct": {
+        "year": "2025",
+        "value": 2.4
+      }
+    }
+  }
+}

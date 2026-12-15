@@ -1,0 +1,16 @@
+CLIENT: Bluewave Group 3893
+CLIENT ID: C003893
+INDUSTRY: Media
+DOCUMENT TYPE: Account Review
+
+This is a synthetic account review for demonstration purposes.
+
+Account status: Active
+Annual revenue: 31238675
+
+The account team should review the client's commercial
+requirements, operational risks, service history,
+and current contract status before making commitments.
+
+This document is synthetic demo data and is not a
+real customer agreement.

@@ -1,0 +1,19 @@
+{
+  "project": "Techwave Synthetic Enterprise Dataset",
+  "generator_version": "1.0",
+  "python_compatibility": "3.13+",
+  "seed": 42,
+  "counts": {
+    "clients": 5000,
+    "contacts": 5000,
+    "opportunities": 300,
+    "support_tickets": 1000,
+    "projects": 200,
+    "employees": 300,
+    "invoices": 50000,
+    "payments": 35097,
+    "pricing_rules": 180,
+    "rag_documents": 150,
+    "benchmark_questions": 15
+  }
+}

@@ -1,0 +1,11 @@
+CLIENT: Initech
+INDUSTRY: Distribution
+DOCUMENT TYPE: Account Exit Summary
+
+The account status is CHURNED.
+
+The customer relationship ended after dissatisfaction
+with service delivery and implementation delays.
+
+Do not represent this account as an active customer.
+Any new commercial engagement requires account review.

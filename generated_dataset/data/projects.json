@@ -1,0 +1,2002 @@
+[
+  {
+    "project_id": "PRJ00001",
+    "client_id": "C003497",
+    "project_name": "Silverline Systems 3497 Implementation",
+    "status": "Planning",
+    "budget": 15681349,
+    "progress_percent": 53,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00002",
+    "client_id": "C000750",
+    "project_name": "Meridian Group 750 Implementation",
+    "status": "On Hold",
+    "budget": 15787048,
+    "progress_percent": 26,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00003",
+    "client_id": "C001213",
+    "project_name": "Summit Systems 1213 Implementation",
+    "status": "On Hold",
+    "budget": 17858173,
+    "progress_percent": 81,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00004",
+    "client_id": "C000772",
+    "project_name": "Northstar Enterprises 772 Implementation",
+    "status": "In Progress",
+    "budget": 15165586,
+    "progress_percent": 41,
+    "risk": "Medium",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00005",
+    "client_id": "C000783",
+    "project_name": "Nexus Solutions 783 Implementation",
+    "status": "Planning",
+    "budget": 2353494,
+    "progress_percent": 56,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00006",
+    "client_id": "C004477",
+    "project_name": "Meridian Solutions 4477 Implementation",
+    "status": "On Hold",
+    "budget": 18566471,
+    "progress_percent": 61,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00007",
+    "client_id": "C002919",
+    "project_name": "Orion Solutions 2919 Implementation",
+    "status": "Delayed",
+    "budget": 18045075,
+    "progress_percent": 37,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00008",
+    "client_id": "C002015",
+    "project_name": "Quantum Solutions 2015 Implementation",
+    "status": "On Hold",
+    "budget": 2280851,
+    "progress_percent": 7,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00009",
+    "client_id": "C003364",
+    "project_name": "Atlas Group 3364 Implementation",
+    "status": "Delayed",
+    "budget": 17916781,
+    "progress_percent": 83,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00010",
+    "client_id": "C001711",
+    "project_name": "Atlas Enterprises 1711 Implementation",
+    "status": "On Hold",
+    "budget": 8825811,
+    "progress_percent": 48,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00011",
+    "client_id": "C001980",
+    "project_name": "Quantum Enterprises 1980 Implementation",
+    "status": "In Progress",
+    "budget": 7574269,
+    "progress_percent": 49,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00012",
+    "client_id": "C004695",
+    "project_name": "Nexus Industries 4695 Implementation",
+    "status": "Delayed",
+    "budget": 9476081,
+    "progress_percent": 72,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00013",
+    "client_id": "C002947",
+    "project_name": "Summit Solutions 2947 Implementation",
+    "status": "On Hold",
+    "budget": 5316669,
+    "progress_percent": 1,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00014",
+    "client_id": "C004285",
+    "project_name": "Vertex Enterprises 4285 Implementation",
+    "status": "On Hold",
+    "budget": 18083995,
+    "progress_percent": 46,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00015",
+    "client_id": "C001740",
+    "project_name": "Orion Holdings 1740 Implementation",
+    "status": "In Progress",
+    "budget": 12855291,
+    "progress_percent": 59,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00016",
+    "client_id": "C001514",
+    "project_name": "Brightpath Industries 1514 Implementation",
+    "status": "On Hold",
+    "budget": 2410735,
+    "progress_percent": 61,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00017",
+    "client_id": "C003402",
+    "project_name": "Orion Networks 3402 Implementation",
+    "status": "On Hold",
+    "budget": 4816271,
+    "progress_percent": 46,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00018",
+    "client_id": "C001060",
+    "project_name": "Summit Holdings 1060 Implementation",
+    "status": "Planning",
+    "budget": 14082647,
+    "progress_percent": 53,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00019",
+    "client_id": "C001093",
+    "project_name": "Summit Technologies 1093 Implementation",
+    "status": "Delayed",
+    "budget": 1624589,
+    "progress_percent": 62,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00020",
+    "client_id": "C001109",
+    "project_name": "Apex Technologies 1109 Implementation",
+    "status": "Planning",
+    "budget": 919465,
+    "progress_percent": 70,
+    "risk": "High",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00021",
+    "client_id": "C003897",
+    "project_name": "Apex Systems 3897 Implementation",
+    "status": "Delayed",
+    "budget": 17910903,
+    "progress_percent": 65,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00022",
+    "client_id": "C001194",
+    "project_name": "Nexus Industries 1194 Implementation",
+    "status": "Completed",
+    "budget": 4762144,
+    "progress_percent": 86,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00023",
+    "client_id": "C002629",
+    "project_name": "Orion Group 2629 Implementation",
+    "status": "On Hold",
+    "budget": 8010522,
+    "progress_percent": 8,
+    "risk": "Critical",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00024",
+    "client_id": "C002740",
+    "project_name": "Vertex Enterprises 2740 Implementation",
+    "status": "On Hold",
+    "budget": 16294564,
+    "progress_percent": 64,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00025",
+    "client_id": "C002238",
+    "project_name": "Pioneer Industries 2238 Implementation",
+    "status": "Planning",
+    "budget": 12285638,
+    "progress_percent": 29,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00026",
+    "client_id": "C003312",
+    "project_name": "Bluewave Systems 3312 Implementation",
+    "status": "Completed",
+    "budget": 15788106,
+    "progress_percent": 1,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00027",
+    "client_id": "C001555",
+    "project_name": "Northstar Networks 1555 Implementation",
+    "status": "Completed",
+    "budget": 19480498,
+    "progress_percent": 51,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00028",
+    "client_id": "C004551",
+    "project_name": "Atlas Enterprises 4551 Implementation",
+    "status": "Planning",
+    "budget": 7308090,
+    "progress_percent": 52,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00029",
+    "client_id": "C004711",
+    "project_name": "Silverline Networks 4711 Implementation",
+    "status": "On Hold",
+    "budget": 19844392,
+    "progress_percent": 32,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00030",
+    "client_id": "C000271",
+    "project_name": "Global Holdings 271 Implementation",
+    "status": "Planning",
+    "budget": 6751232,
+    "progress_percent": 24,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00031",
+    "client_id": "C004312",
+    "project_name": "Meridian Holdings 4312 Implementation",
+    "status": "In Progress",
+    "budget": 6350458,
+    "progress_percent": 25,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00032",
+    "client_id": "C003777",
+    "project_name": "Orion Technologies 3777 Implementation",
+    "status": "Planning",
+    "budget": 18691752,
+    "progress_percent": 28,
+    "risk": "High",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00033",
+    "client_id": "C003562",
+    "project_name": "Northstar Technologies 3562 Implementation",
+    "status": "In Progress",
+    "budget": 13118221,
+    "progress_percent": 18,
+    "risk": "High",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00034",
+    "client_id": "C003248",
+    "project_name": "Northstar Enterprises 3248 Implementation",
+    "status": "Delayed",
+    "budget": 10866235,
+    "progress_percent": 9,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00035",
+    "client_id": "C003881",
+    "project_name": "Apex Enterprises 3881 Implementation",
+    "status": "Completed",
+    "budget": 15269749,
+    "progress_percent": 81,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00036",
+    "client_id": "C004671",
+    "project_name": "Nexus Solutions 4671 Implementation",
+    "status": "On Hold",
+    "budget": 9747287,
+    "progress_percent": 15,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00037",
+    "client_id": "C004223",
+    "project_name": "Global Industries 4223 Implementation",
+    "status": "Planning",
+    "budget": 18677898,
+    "progress_percent": 74,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00038",
+    "client_id": "C001582",
+    "project_name": "Brightpath Technologies 1582 Implementation",
+    "status": "In Progress",
+    "budget": 1161444,
+    "progress_percent": 56,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00039",
+    "client_id": "C002396",
+    "project_name": "Evergreen Networks 2396 Implementation",
+    "status": "On Hold",
+    "budget": 2682367,
+    "progress_percent": 60,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00040",
+    "client_id": "C001062",
+    "project_name": "Summit Industries 1062 Implementation",
+    "status": "Delayed",
+    "budget": 8222324,
+    "progress_percent": 76,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00041",
+    "client_id": "C002878",
+    "project_name": "Nexus Industries 2878 Implementation",
+    "status": "Delayed",
+    "budget": 5150302,
+    "progress_percent": 41,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00042",
+    "client_id": "C001577",
+    "project_name": "Summit Networks 1577 Implementation",
+    "status": "Planning",
+    "budget": 18756768,
+    "progress_percent": 73,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00043",
+    "client_id": "C003897",
+    "project_name": "Apex Systems 3897 Implementation",
+    "status": "Completed",
+    "budget": 2201476,
+    "progress_percent": 84,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00044",
+    "client_id": "C004247",
+    "project_name": "Quantum Solutions 4247 Implementation",
+    "status": "Completed",
+    "budget": 2382567,
+    "progress_percent": 25,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00045",
+    "client_id": "C000931",
+    "project_name": "Global Enterprises 931 Implementation",
+    "status": "Delayed",
+    "budget": 17307663,
+    "progress_percent": 98,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00046",
+    "client_id": "C001706",
+    "project_name": "Meridian Technologies 1706 Implementation",
+    "status": "Planning",
+    "budget": 7113656,
+    "progress_percent": 90,
+    "risk": "Medium",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00047",
+    "client_id": "C002826",
+    "project_name": "Nexus Systems 2826 Implementation",
+    "status": "On Hold",
+    "budget": 14899839,
+    "progress_percent": 59,
+    "risk": "High",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00048",
+    "client_id": "C003151",
+    "project_name": "Meridian Enterprises 3151 Implementation",
+    "status": "Planning",
+    "budget": 10297422,
+    "progress_percent": 64,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00049",
+    "client_id": "C003213",
+    "project_name": "Apex Solutions 3213 Implementation",
+    "status": "In Progress",
+    "budget": 18906711,
+    "progress_percent": 87,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00050",
+    "client_id": "C002594",
+    "project_name": "Nexus Technologies 2594 Implementation",
+    "status": "Planning",
+    "budget": 15041024,
+    "progress_percent": 5,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00051",
+    "client_id": "C000534",
+    "project_name": "Orion Solutions 534 Implementation",
+    "status": "On Hold",
+    "budget": 17648033,
+    "progress_percent": 66,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00052",
+    "client_id": "C002830",
+    "project_name": "Meridian Technologies 2830 Implementation",
+    "status": "Planning",
+    "budget": 8299005,
+    "progress_percent": 10,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00053",
+    "client_id": "C001339",
+    "project_name": "Pioneer Enterprises 1339 Implementation",
+    "status": "On Hold",
+    "budget": 14136058,
+    "progress_percent": 57,
+    "risk": "Medium",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00054",
+    "client_id": "C003660",
+    "project_name": "Pioneer Technologies 3660 Implementation",
+    "status": "Delayed",
+    "budget": 13621653,
+    "progress_percent": 70,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00055",
+    "client_id": "C004413",
+    "project_name": "Brightpath Networks 4413 Implementation",
+    "status": "Completed",
+    "budget": 10448427,
+    "progress_percent": 49,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00056",
+    "client_id": "C003734",
+    "project_name": "Meridian Industries 3734 Implementation",
+    "status": "On Hold",
+    "budget": 3817786,
+    "progress_percent": 21,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00057",
+    "client_id": "C004927",
+    "project_name": "Apex Holdings 4927 Implementation",
+    "status": "Delayed",
+    "budget": 4607361,
+    "progress_percent": 60,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00058",
+    "client_id": "C002621",
+    "project_name": "Quantum Networks 2621 Implementation",
+    "status": "On Hold",
+    "budget": 19043728,
+    "progress_percent": 65,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00059",
+    "client_id": "C004911",
+    "project_name": "Brightpath Group 4911 Implementation",
+    "status": "Planning",
+    "budget": 14234395,
+    "progress_percent": 91,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00060",
+    "client_id": "C000282",
+    "project_name": "Quantum Systems 282 Implementation",
+    "status": "Delayed",
+    "budget": 3881050,
+    "progress_percent": 36,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00061",
+    "client_id": "C002975",
+    "project_name": "Brightpath Group 2975 Implementation",
+    "status": "Completed",
+    "budget": 4790057,
+    "progress_percent": 30,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00062",
+    "client_id": "C004358",
+    "project_name": "Meridian Solutions 4358 Implementation",
+    "status": "In Progress",
+    "budget": 4186665,
+    "progress_percent": 51,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00063",
+    "client_id": "C004759",
+    "project_name": "Quantum Technologies 4759 Implementation",
+    "status": "Planning",
+    "budget": 1667765,
+    "progress_percent": 30,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00064",
+    "client_id": "C002514",
+    "project_name": "Atlas Group 2514 Implementation",
+    "status": "Completed",
+    "budget": 2481851,
+    "progress_percent": 94,
+    "risk": "High",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00065",
+    "client_id": "C002931",
+    "project_name": "Orion Solutions 2931 Implementation",
+    "status": "Planning",
+    "budget": 7063292,
+    "progress_percent": 6,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00066",
+    "client_id": "C002681",
+    "project_name": "Vertex Industries 2681 Implementation",
+    "status": "Delayed",
+    "budget": 5437718,
+    "progress_percent": 76,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00067",
+    "client_id": "C001623",
+    "project_name": "Brightpath Systems 1623 Implementation",
+    "status": "Delayed",
+    "budget": 6172185,
+    "progress_percent": 81,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00068",
+    "client_id": "C003918",
+    "project_name": "Northstar Systems 3918 Implementation",
+    "status": "Planning",
+    "budget": 19073172,
+    "progress_percent": 25,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00069",
+    "client_id": "C003405",
+    "project_name": "Vertex Holdings 3405 Implementation",
+    "status": "In Progress",
+    "budget": 573228,
+    "progress_percent": 26,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00070",
+    "client_id": "C004136",
+    "project_name": "Atlas Technologies 4136 Implementation",
+    "status": "In Progress",
+    "budget": 17175845,
+    "progress_percent": 8,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00071",
+    "client_id": "C001209",
+    "project_name": "Brightpath Holdings 1209 Implementation",
+    "status": "On Hold",
+    "budget": 9741990,
+    "progress_percent": 99,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00072",
+    "client_id": "C001201",
+    "project_name": "Global Technologies 1201 Implementation",
+    "status": "Delayed",
+    "budget": 16890096,
+    "progress_percent": 78,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00073",
+    "client_id": "C001547",
+    "project_name": "Nexus Group 1547 Implementation",
+    "status": "In Progress",
+    "budget": 4438350,
+    "progress_percent": 87,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00074",
+    "client_id": "C001632",
+    "project_name": "Orion Industries 1632 Implementation",
+    "status": "Planning",
+    "budget": 18597572,
+    "progress_percent": 91,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00075",
+    "client_id": "C003299",
+    "project_name": "Atlas Networks 3299 Implementation",
+    "status": "In Progress",
+    "budget": 3178438,
+    "progress_percent": 11,
+    "risk": "High",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00076",
+    "client_id": "C001394",
+    "project_name": "Orion Industries 1394 Implementation",
+    "status": "Planning",
+    "budget": 12234457,
+    "progress_percent": 26,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00077",
+    "client_id": "C000121",
+    "project_name": "Bluewave Networks 121 Implementation",
+    "status": "Delayed",
+    "budget": 2355825,
+    "progress_percent": 20,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00078",
+    "client_id": "C000591",
+    "project_name": "Northstar Holdings 591 Implementation",
+    "status": "Completed",
+    "budget": 16902134,
+    "progress_percent": 69,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00079",
+    "client_id": "C004201",
+    "project_name": "Atlas Solutions 4201 Implementation",
+    "status": "On Hold",
+    "budget": 8884917,
+    "progress_percent": 31,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00080",
+    "client_id": "C002259",
+    "project_name": "Summit Solutions 2259 Implementation",
+    "status": "Delayed",
+    "budget": 9109208,
+    "progress_percent": 17,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00081",
+    "client_id": "C000699",
+    "project_name": "Meridian Holdings 699 Implementation",
+    "status": "Completed",
+    "budget": 17255742,
+    "progress_percent": 66,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00082",
+    "client_id": "C001456",
+    "project_name": "Orion Enterprises 1456 Implementation",
+    "status": "Planning",
+    "budget": 9702894,
+    "progress_percent": 20,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00083",
+    "client_id": "C002975",
+    "project_name": "Brightpath Group 2975 Implementation",
+    "status": "Completed",
+    "budget": 11861428,
+    "progress_percent": 56,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00084",
+    "client_id": "C003475",
+    "project_name": "Silverline Group 3475 Implementation",
+    "status": "In Progress",
+    "budget": 2766897,
+    "progress_percent": 88,
+    "risk": "High",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00085",
+    "client_id": "C003348",
+    "project_name": "Nexus Systems 3348 Implementation",
+    "status": "In Progress",
+    "budget": 11004444,
+    "progress_percent": 7,
+    "risk": "Medium",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00086",
+    "client_id": "C002325",
+    "project_name": "Summit Systems 2325 Implementation",
+    "status": "In Progress",
+    "budget": 3265532,
+    "progress_percent": 2,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00087",
+    "client_id": "C001000",
+    "project_name": "Global Networks 1000 Implementation",
+    "status": "Delayed",
+    "budget": 2824108,
+    "progress_percent": 5,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00088",
+    "client_id": "C002635",
+    "project_name": "Orion Solutions 2635 Implementation",
+    "status": "Delayed",
+    "budget": 17390395,
+    "progress_percent": 23,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00089",
+    "client_id": "C004692",
+    "project_name": "Orion Networks 4692 Implementation",
+    "status": "Delayed",
+    "budget": 2658263,
+    "progress_percent": 88,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00090",
+    "client_id": "C002078",
+    "project_name": "Global Solutions 2078 Implementation",
+    "status": "Delayed",
+    "budget": 4675230,
+    "progress_percent": 48,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00091",
+    "client_id": "C002518",
+    "project_name": "Meridian Industries 2518 Implementation",
+    "status": "Completed",
+    "budget": 11660917,
+    "progress_percent": 31,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00092",
+    "client_id": "C001247",
+    "project_name": "Pioneer Group 1247 Implementation",
+    "status": "In Progress",
+    "budget": 17665985,
+    "progress_percent": 85,
+    "risk": "Critical",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00093",
+    "client_id": "C004246",
+    "project_name": "Silverline Industries 4246 Implementation",
+    "status": "In Progress",
+    "budget": 6641841,
+    "progress_percent": 80,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00094",
+    "client_id": "C001998",
+    "project_name": "Evergreen Enterprises 1998 Implementation",
+    "status": "Completed",
+    "budget": 15298945,
+    "progress_percent": 56,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00095",
+    "client_id": "C004516",
+    "project_name": "Bluewave Solutions 4516 Implementation",
+    "status": "On Hold",
+    "budget": 12935989,
+    "progress_percent": 26,
+    "risk": "High",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00096",
+    "client_id": "C002901",
+    "project_name": "Vertex Enterprises 2901 Implementation",
+    "status": "Planning",
+    "budget": 17151397,
+    "progress_percent": 7,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00097",
+    "client_id": "C002596",
+    "project_name": "Atlas Solutions 2596 Implementation",
+    "status": "On Hold",
+    "budget": 18402247,
+    "progress_percent": 11,
+    "risk": "Medium",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00098",
+    "client_id": "C003059",
+    "project_name": "Brightpath Enterprises 3059 Implementation",
+    "status": "Delayed",
+    "budget": 12247767,
+    "progress_percent": 17,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00099",
+    "client_id": "C004721",
+    "project_name": "Brightpath Industries 4721 Implementation",
+    "status": "On Hold",
+    "budget": 8878870,
+    "progress_percent": 0,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00100",
+    "client_id": "C001672",
+    "project_name": "Evergreen Holdings 1672 Implementation",
+    "status": "Planning",
+    "budget": 3926750,
+    "progress_percent": 51,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00101",
+    "client_id": "C004283",
+    "project_name": "Brightpath Holdings 4283 Implementation",
+    "status": "Planning",
+    "budget": 10858756,
+    "progress_percent": 98,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00102",
+    "client_id": "C001486",
+    "project_name": "Orion Holdings 1486 Implementation",
+    "status": "Planning",
+    "budget": 4879115,
+    "progress_percent": 49,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00103",
+    "client_id": "C004836",
+    "project_name": "Brightpath Group 4836 Implementation",
+    "status": "Planning",
+    "budget": 14764486,
+    "progress_percent": 88,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00104",
+    "client_id": "C001121",
+    "project_name": "Summit Enterprises 1121 Implementation",
+    "status": "On Hold",
+    "budget": 13582219,
+    "progress_percent": 60,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00105",
+    "client_id": "C004868",
+    "project_name": "Pioneer Solutions 4868 Implementation",
+    "status": "Completed",
+    "budget": 15227848,
+    "progress_percent": 65,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00106",
+    "client_id": "C002329",
+    "project_name": "Pioneer Networks 2329 Implementation",
+    "status": "On Hold",
+    "budget": 7022399,
+    "progress_percent": 13,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00107",
+    "client_id": "C004866",
+    "project_name": "Atlas Technologies 4866 Implementation",
+    "status": "In Progress",
+    "budget": 10698270,
+    "progress_percent": 69,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00108",
+    "client_id": "C002976",
+    "project_name": "Global Systems 2976 Implementation",
+    "status": "Completed",
+    "budget": 10968817,
+    "progress_percent": 73,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00109",
+    "client_id": "C002799",
+    "project_name": "Evergreen Networks 2799 Implementation",
+    "status": "Completed",
+    "budget": 10558107,
+    "progress_percent": 62,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00110",
+    "client_id": "C003626",
+    "project_name": "Bluewave Group 3626 Implementation",
+    "status": "Planning",
+    "budget": 11229661,
+    "progress_percent": 42,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00111",
+    "client_id": "C004274",
+    "project_name": "Evergreen Networks 4274 Implementation",
+    "status": "On Hold",
+    "budget": 13126731,
+    "progress_percent": 32,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00112",
+    "client_id": "C001238",
+    "project_name": "Atlas Holdings 1238 Implementation",
+    "status": "Delayed",
+    "budget": 13657815,
+    "progress_percent": 75,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00113",
+    "client_id": "C000876",
+    "project_name": "Nexus Technologies 876 Implementation",
+    "status": "On Hold",
+    "budget": 3878408,
+    "progress_percent": 41,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00114",
+    "client_id": "C004805",
+    "project_name": "Nexus Enterprises 4805 Implementation",
+    "status": "On Hold",
+    "budget": 7104754,
+    "progress_percent": 90,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00115",
+    "client_id": "C001657",
+    "project_name": "Orion Group 1657 Implementation",
+    "status": "Delayed",
+    "budget": 7086246,
+    "progress_percent": 6,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00116",
+    "client_id": "C001291",
+    "project_name": "Brightpath Holdings 1291 Implementation",
+    "status": "Planning",
+    "budget": 9989187,
+    "progress_percent": 65,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00117",
+    "client_id": "C000164",
+    "project_name": "Meridian Industries 164 Implementation",
+    "status": "Planning",
+    "budget": 12154225,
+    "progress_percent": 18,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00118",
+    "client_id": "C001699",
+    "project_name": "Brightpath Networks 1699 Implementation",
+    "status": "On Hold",
+    "budget": 4201403,
+    "progress_percent": 6,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00119",
+    "client_id": "C003643",
+    "project_name": "Vertex Enterprises 3643 Implementation",
+    "status": "In Progress",
+    "budget": 7402248,
+    "progress_percent": 88,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00120",
+    "client_id": "C003910",
+    "project_name": "Apex Solutions 3910 Implementation",
+    "status": "Planning",
+    "budget": 11985035,
+    "progress_percent": 84,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00121",
+    "client_id": "C004564",
+    "project_name": "Vertex Holdings 4564 Implementation",
+    "status": "On Hold",
+    "budget": 13872731,
+    "progress_percent": 98,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00122",
+    "client_id": "C000495",
+    "project_name": "Apex Group 495 Implementation",
+    "status": "In Progress",
+    "budget": 3961056,
+    "progress_percent": 96,
+    "risk": "Critical",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00123",
+    "client_id": "C003651",
+    "project_name": "Evergreen Systems 3651 Implementation",
+    "status": "In Progress",
+    "budget": 17953843,
+    "progress_percent": 13,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00124",
+    "client_id": "C002052",
+    "project_name": "Summit Networks 2052 Implementation",
+    "status": "Planning",
+    "budget": 15835689,
+    "progress_percent": 30,
+    "risk": "High",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00125",
+    "client_id": "C000680",
+    "project_name": "Northstar Networks 680 Implementation",
+    "status": "On Hold",
+    "budget": 1185228,
+    "progress_percent": 100,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00126",
+    "client_id": "C001739",
+    "project_name": "Apex Technologies 1739 Implementation",
+    "status": "Delayed",
+    "budget": 13736794,
+    "progress_percent": 79,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00127",
+    "client_id": "C002783",
+    "project_name": "Atlas Systems 2783 Implementation",
+    "status": "On Hold",
+    "budget": 16396496,
+    "progress_percent": 7,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00128",
+    "client_id": "C002350",
+    "project_name": "Northstar Systems 2350 Implementation",
+    "status": "In Progress",
+    "budget": 4969884,
+    "progress_percent": 84,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00129",
+    "client_id": "C003013",
+    "project_name": "Meridian Networks 3013 Implementation",
+    "status": "Delayed",
+    "budget": 16459181,
+    "progress_percent": 58,
+    "risk": "Medium",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00130",
+    "client_id": "C000385",
+    "project_name": "Apex Systems 385 Implementation",
+    "status": "Delayed",
+    "budget": 8362874,
+    "progress_percent": 53,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00131",
+    "client_id": "C004721",
+    "project_name": "Brightpath Industries 4721 Implementation",
+    "status": "Completed",
+    "budget": 9673610,
+    "progress_percent": 28,
+    "risk": "High",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00132",
+    "client_id": "C004463",
+    "project_name": "Brightpath Networks 4463 Implementation",
+    "status": "In Progress",
+    "budget": 1567095,
+    "progress_percent": 13,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00133",
+    "client_id": "C003384",
+    "project_name": "Global Networks 3384 Implementation",
+    "status": "Completed",
+    "budget": 3155279,
+    "progress_percent": 20,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00134",
+    "client_id": "C000632",
+    "project_name": "Orion Enterprises 632 Implementation",
+    "status": "Planning",
+    "budget": 12923149,
+    "progress_percent": 28,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00135",
+    "client_id": "C000883",
+    "project_name": "Brightpath Industries 883 Implementation",
+    "status": "In Progress",
+    "budget": 17064710,
+    "progress_percent": 92,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00136",
+    "client_id": "C001585",
+    "project_name": "Pioneer Enterprises 1585 Implementation",
+    "status": "Completed",
+    "budget": 13925850,
+    "progress_percent": 22,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00137",
+    "client_id": "C001240",
+    "project_name": "Silverline Networks 1240 Implementation",
+    "status": "Completed",
+    "budget": 4694414,
+    "progress_percent": 33,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00138",
+    "client_id": "C000097",
+    "project_name": "Silverline Holdings 97 Implementation",
+    "status": "On Hold",
+    "budget": 14892512,
+    "progress_percent": 60,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00139",
+    "client_id": "C000111",
+    "project_name": "Apex Industries 111 Implementation",
+    "status": "Completed",
+    "budget": 2673715,
+    "progress_percent": 55,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00140",
+    "client_id": "C004841",
+    "project_name": "Apex Enterprises 4841 Implementation",
+    "status": "In Progress",
+    "budget": 12466263,
+    "progress_percent": 17,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00141",
+    "client_id": "C002987",
+    "project_name": "Northstar Systems 2987 Implementation",
+    "status": "Delayed",
+    "budget": 15401989,
+    "progress_percent": 43,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00142",
+    "client_id": "C004210",
+    "project_name": "Bluewave Systems 4210 Implementation",
+    "status": "Planning",
+    "budget": 4220736,
+    "progress_percent": 20,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00143",
+    "client_id": "C002931",
+    "project_name": "Orion Solutions 2931 Implementation",
+    "status": "Completed",
+    "budget": 11258849,
+    "progress_percent": 87,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00144",
+    "client_id": "C001998",
+    "project_name": "Evergreen Enterprises 1998 Implementation",
+    "status": "Planning",
+    "budget": 8956982,
+    "progress_percent": 2,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00145",
+    "client_id": "C001632",
+    "project_name": "Orion Industries 1632 Implementation",
+    "status": "On Hold",
+    "budget": 7343800,
+    "progress_percent": 67,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00146",
+    "client_id": "C003682",
+    "project_name": "Northstar Group 3682 Implementation",
+    "status": "Planning",
+    "budget": 16452091,
+    "progress_percent": 83,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00147",
+    "client_id": "C001759",
+    "project_name": "Apex Solutions 1759 Implementation",
+    "status": "In Progress",
+    "budget": 12310694,
+    "progress_percent": 79,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00148",
+    "client_id": "C001370",
+    "project_name": "Bluewave Enterprises 1370 Implementation",
+    "status": "In Progress",
+    "budget": 19242360,
+    "progress_percent": 38,
+    "risk": "High",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00149",
+    "client_id": "C001061",
+    "project_name": "Apex Networks 1061 Implementation",
+    "status": "In Progress",
+    "budget": 5546495,
+    "progress_percent": 69,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00150",
+    "client_id": "C003863",
+    "project_name": "Brightpath Technologies 3863 Implementation",
+    "status": "Planning",
+    "budget": 1730986,
+    "progress_percent": 50,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00151",
+    "client_id": "C004302",
+    "project_name": "Meridian Industries 4302 Implementation",
+    "status": "Planning",
+    "budget": 4600089,
+    "progress_percent": 69,
+    "risk": "Critical",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00152",
+    "client_id": "C004816",
+    "project_name": "Silverline Enterprises 4816 Implementation",
+    "status": "In Progress",
+    "budget": 18738935,
+    "progress_percent": 27,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00153",
+    "client_id": "C001565",
+    "project_name": "Brightpath Industries 1565 Implementation",
+    "status": "Delayed",
+    "budget": 11680331,
+    "progress_percent": 98,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00154",
+    "client_id": "C001095",
+    "project_name": "Global Networks 1095 Implementation",
+    "status": "On Hold",
+    "budget": 10057232,
+    "progress_percent": 7,
+    "risk": "Medium",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00155",
+    "client_id": "C002154",
+    "project_name": "Pioneer Solutions 2154 Implementation",
+    "status": "Planning",
+    "budget": 12851651,
+    "progress_percent": 70,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00156",
+    "client_id": "C002062",
+    "project_name": "Quantum Solutions 2062 Implementation",
+    "status": "On Hold",
+    "budget": 3607875,
+    "progress_percent": 72,
+    "risk": "Medium",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00157",
+    "client_id": "C004481",
+    "project_name": "Pioneer Solutions 4481 Implementation",
+    "status": "Completed",
+    "budget": 7854009,
+    "progress_percent": 16,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00158",
+    "client_id": "C002677",
+    "project_name": "Pioneer Industries 2677 Implementation",
+    "status": "Planning",
+    "budget": 19524909,
+    "progress_percent": 42,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00159",
+    "client_id": "C003394",
+    "project_name": "Northstar Solutions 3394 Implementation",
+    "status": "In Progress",
+    "budget": 6841937,
+    "progress_percent": 31,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00160",
+    "client_id": "C000212",
+    "project_name": "Orion Holdings 212 Implementation",
+    "status": "Delayed",
+    "budget": 19509442,
+    "progress_percent": 97,
+    "risk": "Medium",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00161",
+    "client_id": "C004457",
+    "project_name": "Orion Enterprises 4457 Implementation",
+    "status": "In Progress",
+    "budget": 8655706,
+    "progress_percent": 25,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00162",
+    "client_id": "C004271",
+    "project_name": "Bluewave Holdings 4271 Implementation",
+    "status": "Completed",
+    "budget": 7361211,
+    "progress_percent": 85,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00163",
+    "client_id": "C004296",
+    "project_name": "Global Technologies 4296 Implementation",
+    "status": "Planning",
+    "budget": 11448748,
+    "progress_percent": 70,
+    "risk": "Medium",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00164",
+    "client_id": "C004800",
+    "project_name": "Evergreen Industries 4800 Implementation",
+    "status": "On Hold",
+    "budget": 11893161,
+    "progress_percent": 72,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00165",
+    "client_id": "C004240",
+    "project_name": "Evergreen Industries 4240 Implementation",
+    "status": "On Hold",
+    "budget": 904588,
+    "progress_percent": 41,
+    "risk": "High",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00166",
+    "client_id": "C002868",
+    "project_name": "Brightpath Networks 2868 Implementation",
+    "status": "Delayed",
+    "budget": 14275272,
+    "progress_percent": 62,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00167",
+    "client_id": "C002466",
+    "project_name": "Nexus Networks 2466 Implementation",
+    "status": "In Progress",
+    "budget": 6638336,
+    "progress_percent": 59,
+    "risk": "Medium",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00168",
+    "client_id": "C000305",
+    "project_name": "Silverline Technologies 305 Implementation",
+    "status": "Completed",
+    "budget": 8541761,
+    "progress_percent": 50,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00169",
+    "client_id": "C000313",
+    "project_name": "Apex Systems 313 Implementation",
+    "status": "Delayed",
+    "budget": 18080613,
+    "progress_percent": 61,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00170",
+    "client_id": "C001152",
+    "project_name": "Brightpath Enterprises 1152 Implementation",
+    "status": "On Hold",
+    "budget": 2005009,
+    "progress_percent": 34,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00171",
+    "client_id": "C001155",
+    "project_name": "Atlas Enterprises 1155 Implementation",
+    "status": "On Hold",
+    "budget": 10281899,
+    "progress_percent": 80,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00172",
+    "client_id": "C003458",
+    "project_name": "Silverline Industries 3458 Implementation",
+    "status": "In Progress",
+    "budget": 7063463,
+    "progress_percent": 81,
+    "risk": "Critical",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00173",
+    "client_id": "C004936",
+    "project_name": "Nexus Networks 4936 Implementation",
+    "status": "On Hold",
+    "budget": 8537651,
+    "progress_percent": 65,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00174",
+    "client_id": "C003674",
+    "project_name": "Atlas Holdings 3674 Implementation",
+    "status": "Planning",
+    "budget": 4307448,
+    "progress_percent": 31,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00175",
+    "client_id": "C003717",
+    "project_name": "Meridian Networks 3717 Implementation",
+    "status": "Completed",
+    "budget": 866656,
+    "progress_percent": 34,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00176",
+    "client_id": "C000804",
+    "project_name": "Silverline Systems 804 Implementation",
+    "status": "Completed",
+    "budget": 19460120,
+    "progress_percent": 59,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00177",
+    "client_id": "C003730",
+    "project_name": "Pioneer Solutions 3730 Implementation",
+    "status": "On Hold",
+    "budget": 15525826,
+    "progress_percent": 27,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00178",
+    "client_id": "C004131",
+    "project_name": "Brightpath Industries 4131 Implementation",
+    "status": "Planning",
+    "budget": 6314827,
+    "progress_percent": 62,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00179",
+    "client_id": "C003459",
+    "project_name": "Silverline Industries 3459 Implementation",
+    "status": "In Progress",
+    "budget": 6609064,
+    "progress_percent": 40,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00180",
+    "client_id": "C004263",
+    "project_name": "Meridian Holdings 4263 Implementation",
+    "status": "Delayed",
+    "budget": 2910553,
+    "progress_percent": 72,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00181",
+    "client_id": "C001218",
+    "project_name": "Meridian Technologies 1218 Implementation",
+    "status": "In Progress",
+    "budget": 4990640,
+    "progress_percent": 9,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00182",
+    "client_id": "C004153",
+    "project_name": "Vertex Industries 4153 Implementation",
+    "status": "On Hold",
+    "budget": 14813174,
+    "progress_percent": 78,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00183",
+    "client_id": "C003317",
+    "project_name": "Brightpath Networks 3317 Implementation",
+    "status": "Completed",
+    "budget": 1514165,
+    "progress_percent": 60,
+    "risk": "Low",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00184",
+    "client_id": "C002528",
+    "project_name": "Brightpath Networks 2528 Implementation",
+    "status": "Planning",
+    "budget": 11299297,
+    "progress_percent": 63,
+    "risk": "Medium",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00185",
+    "client_id": "C000727",
+    "project_name": "Pioneer Group 727 Implementation",
+    "status": "Completed",
+    "budget": 19204322,
+    "progress_percent": 43,
+    "risk": "High",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00186",
+    "client_id": "C001710",
+    "project_name": "Bluewave Networks 1710 Implementation",
+    "status": "Completed",
+    "budget": 19510429,
+    "progress_percent": 65,
+    "risk": "Low",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00187",
+    "client_id": "C002862",
+    "project_name": "Bluewave Industries 2862 Implementation",
+    "status": "In Progress",
+    "budget": 10872724,
+    "progress_percent": 1,
+    "risk": "High",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00188",
+    "client_id": "C002408",
+    "project_name": "Orion Networks 2408 Implementation",
+    "status": "Completed",
+    "budget": 10093274,
+    "progress_percent": 72,
+    "risk": "Medium",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00189",
+    "client_id": "C000341",
+    "project_name": "Nexus Enterprises 341 Implementation",
+    "status": "On Hold",
+    "budget": 2714707,
+    "progress_percent": 98,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00190",
+    "client_id": "C004777",
+    "project_name": "Evergreen Holdings 4777 Implementation",
+    "status": "In Progress",
+    "budget": 9569204,
+    "progress_percent": 45,
+    "risk": "Critical",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00191",
+    "client_id": "C000586",
+    "project_name": "Vertex Enterprises 586 Implementation",
+    "status": "In Progress",
+    "budget": 1385435,
+    "progress_percent": 60,
+    "risk": "Medium",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00192",
+    "client_id": "C003726",
+    "project_name": "Silverline Enterprises 3726 Implementation",
+    "status": "Delayed",
+    "budget": 11316286,
+    "progress_percent": 31,
+    "risk": "Medium",
+    "planned_duration_weeks": 24
+  },
+  {
+    "project_id": "PRJ00193",
+    "client_id": "C003076",
+    "project_name": "Pioneer Industries 3076 Implementation",
+    "status": "In Progress",
+    "budget": 11134868,
+    "progress_percent": 93,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00194",
+    "client_id": "C004508",
+    "project_name": "Vertex Networks 4508 Implementation",
+    "status": "Planning",
+    "budget": 6616105,
+    "progress_percent": 61,
+    "risk": "Low",
+    "planned_duration_weeks": 12
+  },
+  {
+    "project_id": "PRJ00195",
+    "client_id": "C001524",
+    "project_name": "Global Networks 1524 Implementation",
+    "status": "In Progress",
+    "budget": 15685737,
+    "progress_percent": 30,
+    "risk": "Critical",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00196",
+    "client_id": "C001142",
+    "project_name": "Evergreen Technologies 1142 Implementation",
+    "status": "Completed",
+    "budget": 7196939,
+    "progress_percent": 97,
+    "risk": "Critical",
+    "planned_duration_weeks": 4
+  },
+  {
+    "project_id": "PRJ00197",
+    "client_id": "C003833",
+    "project_name": "Vertex Holdings 3833 Implementation",
+    "status": "Planning",
+    "budget": 13261150,
+    "progress_percent": 71,
+    "risk": "Low",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00198",
+    "client_id": "C004494",
+    "project_name": "Evergreen Enterprises 4494 Implementation",
+    "status": "In Progress",
+    "budget": 11882288,
+    "progress_percent": 67,
+    "risk": "Low",
+    "planned_duration_weeks": 16
+  },
+  {
+    "project_id": "PRJ00199",
+    "client_id": "C004153",
+    "project_name": "Vertex Industries 4153 Implementation",
+    "status": "Planning",
+    "budget": 1478883,
+    "progress_percent": 99,
+    "risk": "High",
+    "planned_duration_weeks": 8
+  },
+  {
+    "project_id": "PRJ00200",
+    "client_id": "C002442",
+    "project_name": "Atlas Technologies 2442 Implementation",
+    "status": "Delayed",
+    "budget": 917490,
+    "progress_percent": 24,
+    "risk": "High",
+    "planned_duration_weeks": 16
+  }
+]

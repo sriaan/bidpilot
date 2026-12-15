@@ -1,0 +1,3602 @@
+[
+  {
+    "employee_id": "EMP0001",
+    "name": "Emily Smith",
+    "department": "Engineering",
+    "role": "Developer",
+    "skills": [
+      "Cloud",
+      "AI",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0002",
+    "name": "Daniel Kumar",
+    "department": "Security",
+    "role": "Director",
+    "skills": [
+      "Security",
+      "Project Management",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0003",
+    "name": "Ananya Singh",
+    "department": "Finance",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "Security",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0004",
+    "name": "Karan Smith",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "SQL",
+      "Security",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0005",
+    "name": "Arjun Johnson",
+    "department": "Sales",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "Project Management",
+      "Cloud"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0006",
+    "name": "Priya Mehta",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Security",
+      "Machine Learning",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0007",
+    "name": "Emily Sharma",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Salesforce",
+      "Networking",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0008",
+    "name": "Riya Patel",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "Python",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0009",
+    "name": "Ishaan Singh",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Cloud",
+      "AI",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0010",
+    "name": "Aarav Reddy",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0011",
+    "name": "Aarav Smith",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "AI",
+      "Python",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0012",
+    "name": "Daniel Smith",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Security",
+      "AI",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0013",
+    "name": "Ishaan Rao",
+    "department": "HR",
+    "role": "Developer",
+    "skills": [
+      "Cloud",
+      "Networking",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0014",
+    "name": "Vihaan Sharma",
+    "department": "Engineering",
+    "role": "Consultant",
+    "skills": [
+      "SQL",
+      "AI",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0015",
+    "name": "Rahul Mehta",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "Security",
+      "Project Management",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0016",
+    "name": "Daniel Smith",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Python",
+      "Salesforce",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0017",
+    "name": "Karan Johnson",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0018",
+    "name": "Karan Singh",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Project Management",
+      "Cloud",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0019",
+    "name": "Neha Johnson",
+    "department": "Sales",
+    "role": "Analyst",
+    "skills": [
+      "Project Management",
+      "Security",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0020",
+    "name": "Arjun Gupta",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "Project Management",
+      "Security",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0021",
+    "name": "Emily Reddy",
+    "department": "Support",
+    "role": "Director",
+    "skills": [
+      "Salesforce",
+      "SQL",
+      "Security"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0022",
+    "name": "Riya Rao",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "Python",
+      "Networking",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0023",
+    "name": "Ishaan Sharma",
+    "department": "Sales",
+    "role": "Manager",
+    "skills": [
+      "RAG",
+      "Python",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0024",
+    "name": "James Sharma",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "Project Management",
+      "Networking",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0025",
+    "name": "Ananya Singh",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Salesforce",
+      "RAG",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0026",
+    "name": "Riya Gupta",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "RAG",
+      "Machine Learning",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0027",
+    "name": "Sophia Reddy",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Salesforce",
+      "Cloud",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0028",
+    "name": "Aarav Singh",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Python",
+      "Salesforce",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0029",
+    "name": "Sophia Smith",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "AI",
+      "RAG",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0030",
+    "name": "Oliver Rao",
+    "department": "Engineering",
+    "role": "Developer",
+    "skills": [
+      "Machine Learning",
+      "Project Management",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0031",
+    "name": "Emily Mehta",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "SQL",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0032",
+    "name": "Arjun Singh",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "AI",
+      "Security",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0033",
+    "name": "Priya Mehta",
+    "department": "Engineering",
+    "role": "Consultant",
+    "skills": [
+      "Machine Learning",
+      "Security",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0034",
+    "name": "Daniel Mehta",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "SQL",
+      "Machine Learning",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0035",
+    "name": "Emily Singh",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "AI",
+      "Project Management",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0036",
+    "name": "Ishaan Patel",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "AI",
+      "Machine Learning",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0037",
+    "name": "Emily Kumar",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "AI",
+      "Salesforce",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0038",
+    "name": "Emily Patel",
+    "department": "Security",
+    "role": "Director",
+    "skills": [
+      "Networking",
+      "Python",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0039",
+    "name": "Ishaan Sharma",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "Salesforce",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0040",
+    "name": "Daniel Sharma",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "Project Management",
+      "RAG",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0041",
+    "name": "Riya Patel",
+    "department": "Engineering",
+    "role": "Consultant",
+    "skills": [
+      "Networking",
+      "Machine Learning",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0042",
+    "name": "Riya Rao",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "SQL",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0043",
+    "name": "James Gupta",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "Python",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0044",
+    "name": "Rahul Johnson",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Cloud",
+      "AI",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0045",
+    "name": "Oliver Smith",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "SQL",
+      "RAG",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0046",
+    "name": "Daniel Gupta",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "Security",
+      "AI",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0047",
+    "name": "Emily Kumar",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "Cloud",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0048",
+    "name": "Ishaan Kumar",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Salesforce",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0049",
+    "name": "Vihaan Reddy",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "AI",
+      "Project Management",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0050",
+    "name": "Riya Smith",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "SQL",
+      "Machine Learning",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0051",
+    "name": "Karan Sharma",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "Security",
+      "Project Management",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0052",
+    "name": "Neha Smith",
+    "department": "HR",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Machine Learning",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0053",
+    "name": "Vihaan Sharma",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Security",
+      "RAG",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0054",
+    "name": "Priya Gupta",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "Salesforce",
+      "Project Management",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0055",
+    "name": "Daniel Smith",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "SQL",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0056",
+    "name": "Arjun Singh",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0057",
+    "name": "Neha Mehta",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Project Management",
+      "Machine Learning",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0058",
+    "name": "Riya Sharma",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "Project Management",
+      "Networking",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0059",
+    "name": "James Gupta",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "Networking",
+      "Machine Learning",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0060",
+    "name": "Oliver Smith",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "SQL",
+      "Salesforce",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0061",
+    "name": "Priya Kumar",
+    "department": "HR",
+    "role": "Developer",
+    "skills": [
+      "Networking",
+      "Machine Learning",
+      "Cloud"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0062",
+    "name": "Ananya Patel",
+    "department": "Engineering",
+    "role": "Developer",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0063",
+    "name": "Oliver Singh",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "RAG",
+      "AI",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0064",
+    "name": "Daniel Singh",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "Salesforce",
+      "Machine Learning",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0065",
+    "name": "Vihaan Sharma",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "Security",
+      "Salesforce",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0066",
+    "name": "Vihaan Johnson",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "RAG",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0067",
+    "name": "Arjun Mehta",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Networking",
+      "Salesforce",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0068",
+    "name": "Riya Singh",
+    "department": "Finance",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "SQL",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0069",
+    "name": "Vihaan Gupta",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Networking",
+      "Security",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0070",
+    "name": "Ishaan Rao",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "RAG",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0071",
+    "name": "Ananya Rao",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "Python",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0072",
+    "name": "Daniel Gupta",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "Project Management",
+      "Networking",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0073",
+    "name": "Priya Smith",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0074",
+    "name": "James Singh",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "Networking",
+      "AI",
+      "Machine Learning"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0075",
+    "name": "James Johnson",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "Machine Learning",
+      "Project Management",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0076",
+    "name": "Ishaan Sharma",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "RAG",
+      "Project Management",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0077",
+    "name": "Arjun Singh",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "RAG",
+      "Security",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0078",
+    "name": "Oliver Johnson",
+    "department": "Engineering",
+    "role": "Developer",
+    "skills": [
+      "SQL",
+      "RAG",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0079",
+    "name": "Emily Mehta",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "RAG",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0080",
+    "name": "Emily Kumar",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Cloud",
+      "Salesforce",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0081",
+    "name": "Rahul Gupta",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "Machine Learning",
+      "RAG",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0082",
+    "name": "Oliver Sharma",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "Salesforce",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0083",
+    "name": "Emily Rao",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "SQL",
+      "Cloud",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0084",
+    "name": "Priya Sharma",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "RAG",
+      "Project Management",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0085",
+    "name": "Ananya Reddy",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "SQL",
+      "RAG",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0086",
+    "name": "Arjun Gupta",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "Salesforce",
+      "Security",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0087",
+    "name": "Arjun Singh",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "SQL",
+      "RAG",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0088",
+    "name": "Neha Singh",
+    "department": "HR",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "Machine Learning",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0089",
+    "name": "Aarav Smith",
+    "department": "Sales",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "Security",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0090",
+    "name": "Ishaan Singh",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "Networking",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0091",
+    "name": "Neha Rao",
+    "department": "Security",
+    "role": "Analyst",
+    "skills": [
+      "RAG",
+      "Salesforce",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0092",
+    "name": "Ananya Mehta",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "Machine Learning",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0093",
+    "name": "Riya Reddy",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Cloud",
+      "Project Management",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0094",
+    "name": "Riya Reddy",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "RAG",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0095",
+    "name": "Riya Kumar",
+    "department": "HR",
+    "role": "Architect",
+    "skills": [
+      "Cloud",
+      "SQL",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0096",
+    "name": "Vihaan Patel",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "Project Management",
+      "Salesforce",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0097",
+    "name": "Arjun Patel",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "RAG",
+      "Machine Learning",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0098",
+    "name": "Daniel Mehta",
+    "department": "Sales",
+    "role": "Manager",
+    "skills": [
+      "Python",
+      "Salesforce",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0099",
+    "name": "Priya Singh",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "Python",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0100",
+    "name": "Arjun Mehta",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Project Management",
+      "Python",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0101",
+    "name": "Oliver Smith",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Project Management",
+      "Python",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0102",
+    "name": "Vihaan Reddy",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "Networking",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0103",
+    "name": "Vihaan Sharma",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "Python",
+      "SQL",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0104",
+    "name": "Priya Patel",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "Python",
+      "RAG",
+      "Security"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0105",
+    "name": "Daniel Sharma",
+    "department": "HR",
+    "role": "Consultant",
+    "skills": [
+      "Networking",
+      "Machine Learning",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0106",
+    "name": "Karan Rao",
+    "department": "Engineering",
+    "role": "Consultant",
+    "skills": [
+      "Cloud",
+      "SQL",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0107",
+    "name": "Arjun Singh",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "Python",
+      "Security",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0108",
+    "name": "Riya Patel",
+    "department": "Security",
+    "role": "Director",
+    "skills": [
+      "SQL",
+      "Salesforce",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0109",
+    "name": "Arjun Rao",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Security",
+      "Machine Learning",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0110",
+    "name": "Priya Rao",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Cloud",
+      "SQL",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0111",
+    "name": "Arjun Smith",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "SQL",
+      "Salesforce",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0112",
+    "name": "Neha Rao",
+    "department": "HR",
+    "role": "Consultant",
+    "skills": [
+      "Security",
+      "Networking",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0113",
+    "name": "Daniel Gupta",
+    "department": "Security",
+    "role": "Manager",
+    "skills": [
+      "Project Management",
+      "Security",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0114",
+    "name": "James Smith",
+    "department": "Finance",
+    "role": "Director",
+    "skills": [
+      "RAG",
+      "Networking",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0115",
+    "name": "Ishaan Reddy",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Cloud",
+      "Salesforce",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0116",
+    "name": "James Singh",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "SQL",
+      "Python",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0117",
+    "name": "Emily Reddy",
+    "department": "HR",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "Networking",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0118",
+    "name": "James Sharma",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Python",
+      "Security",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0119",
+    "name": "Karan Mehta",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Salesforce",
+      "RAG",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0120",
+    "name": "Priya Patel",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Project Management",
+      "Machine Learning",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0121",
+    "name": "Rahul Sharma",
+    "department": "Support",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "Python",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0122",
+    "name": "Priya Sharma",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0123",
+    "name": "Vihaan Johnson",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Python",
+      "Security",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0124",
+    "name": "Oliver Rao",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "RAG",
+      "Machine Learning",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0125",
+    "name": "Ishaan Kumar",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "Machine Learning",
+      "Networking",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0126",
+    "name": "James Sharma",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Project Management",
+      "Machine Learning",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0127",
+    "name": "Vihaan Patel",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "AI",
+      "Project Management",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0128",
+    "name": "Vihaan Rao",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "Project Management",
+      "Cloud",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0129",
+    "name": "Neha Johnson",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "Machine Learning",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0130",
+    "name": "Daniel Sharma",
+    "department": "HR",
+    "role": "Director",
+    "skills": [
+      "Security",
+      "Salesforce",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0131",
+    "name": "Priya Singh",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "AI",
+      "Machine Learning",
+      "RAG"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0132",
+    "name": "Oliver Rao",
+    "department": "Engineering",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "Networking",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0133",
+    "name": "Karan Sharma",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "Networking",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0134",
+    "name": "Riya Smith",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "SQL",
+      "AI",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0135",
+    "name": "Aarav Patel",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "Python",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0136",
+    "name": "Karan Kumar",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "SQL",
+      "Project Management",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0137",
+    "name": "Rahul Reddy",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "RAG",
+      "Machine Learning",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0138",
+    "name": "Neha Johnson",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "Cloud",
+      "Project Management",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0139",
+    "name": "James Mehta",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "Security",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0140",
+    "name": "Priya Sharma",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "SQL",
+      "Machine Learning",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0141",
+    "name": "Sophia Kumar",
+    "department": "Support",
+    "role": "Director",
+    "skills": [
+      "Python",
+      "RAG",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0142",
+    "name": "Riya Singh",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "Cloud",
+      "Machine Learning",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0143",
+    "name": "Priya Kumar",
+    "department": "Engineering",
+    "role": "Consultant",
+    "skills": [
+      "Security",
+      "Salesforce",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0144",
+    "name": "James Patel",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Security",
+      "Python",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0145",
+    "name": "Ishaan Smith",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Cloud",
+      "Salesforce",
+      "Machine Learning"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0146",
+    "name": "Ananya Mehta",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0147",
+    "name": "Arjun Johnson",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0148",
+    "name": "Rahul Sharma",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "Networking",
+      "SQL",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0149",
+    "name": "Emily Gupta",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Networking",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0150",
+    "name": "Riya Singh",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Salesforce",
+      "RAG",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0151",
+    "name": "Ishaan Gupta",
+    "department": "Finance",
+    "role": "Director",
+    "skills": [
+      "Machine Learning",
+      "Salesforce",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0152",
+    "name": "Neha Johnson",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Python",
+      "Project Management",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0153",
+    "name": "Emily Patel",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Python",
+      "Salesforce",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0154",
+    "name": "Rahul Johnson",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "Machine Learning",
+      "Project Management",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0155",
+    "name": "James Singh",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Python",
+      "Security",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0156",
+    "name": "Neha Sharma",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Security",
+      "AI",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0157",
+    "name": "Priya Rao",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "RAG",
+      "Salesforce",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0158",
+    "name": "Riya Sharma",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "SQL",
+      "Python",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0159",
+    "name": "Emily Rao",
+    "department": "Security",
+    "role": "Analyst",
+    "skills": [
+      "Security",
+      "SQL",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0160",
+    "name": "Vihaan Johnson",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Security",
+      "Python",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0161",
+    "name": "Ishaan Rao",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Project Management",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0162",
+    "name": "Daniel Gupta",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "Python",
+      "Security",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0163",
+    "name": "Sophia Singh",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Machine Learning"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0164",
+    "name": "Ananya Patel",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "Cloud",
+      "AI",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0165",
+    "name": "Karan Johnson",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "RAG",
+      "Project Management",
+      "Cloud"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0166",
+    "name": "Priya Reddy",
+    "department": "HR",
+    "role": "Consultant",
+    "skills": [
+      "Cloud",
+      "Networking",
+      "Security"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0167",
+    "name": "Riya Reddy",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Machine Learning",
+      "AI",
+      "Cloud"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0168",
+    "name": "Neha Johnson",
+    "department": "Finance",
+    "role": "Analyst",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0169",
+    "name": "James Mehta",
+    "department": "Engineering",
+    "role": "Consultant",
+    "skills": [
+      "Salesforce",
+      "AI",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0170",
+    "name": "Sophia Kumar",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0171",
+    "name": "Ishaan Sharma",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "AI",
+      "Salesforce",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0172",
+    "name": "Ishaan Rao",
+    "department": "HR",
+    "role": "Director",
+    "skills": [
+      "Salesforce",
+      "Python",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0173",
+    "name": "Daniel Mehta",
+    "department": "Engineering",
+    "role": "Developer",
+    "skills": [
+      "Networking",
+      "Project Management",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0174",
+    "name": "Daniel Smith",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "Python",
+      "Networking",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0175",
+    "name": "Vihaan Kumar",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "AI",
+      "SQL",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0176",
+    "name": "Rahul Patel",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "Networking",
+      "Salesforce",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0177",
+    "name": "Oliver Patel",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Machine Learning",
+      "Salesforce",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0178",
+    "name": "Ananya Rao",
+    "department": "Sales",
+    "role": "Analyst",
+    "skills": [
+      "Project Management",
+      "Security",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0179",
+    "name": "Daniel Gupta",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "SQL",
+      "Project Management",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0180",
+    "name": "Karan Singh",
+    "department": "Security",
+    "role": "Director",
+    "skills": [
+      "Cloud",
+      "SQL",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0181",
+    "name": "Rahul Reddy",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "SQL",
+      "Salesforce",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0182",
+    "name": "Daniel Kumar",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "Salesforce",
+      "SQL",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0183",
+    "name": "Oliver Sharma",
+    "department": "Finance",
+    "role": "Consultant",
+    "skills": [
+      "SQL",
+      "Security",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0184",
+    "name": "Aarav Sharma",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Networking",
+      "Python",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0185",
+    "name": "Neha Mehta",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Cloud",
+      "Python",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0186",
+    "name": "Aarav Sharma",
+    "department": "Finance",
+    "role": "Consultant",
+    "skills": [
+      "Cloud",
+      "RAG",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0187",
+    "name": "James Patel",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0188",
+    "name": "Daniel Smith",
+    "department": "HR",
+    "role": "Consultant",
+    "skills": [
+      "SQL",
+      "RAG",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0189",
+    "name": "Oliver Singh",
+    "department": "HR",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Cloud",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0190",
+    "name": "Priya Johnson",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "Cloud",
+      "Salesforce",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0191",
+    "name": "Oliver Kumar",
+    "department": "Engineering",
+    "role": "Architect",
+    "skills": [
+      "Security",
+      "Machine Learning",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0192",
+    "name": "Priya Smith",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "RAG",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0193",
+    "name": "Vihaan Rao",
+    "department": "HR",
+    "role": "Developer",
+    "skills": [
+      "Networking",
+      "Project Management",
+      "Security"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0194",
+    "name": "Neha Johnson",
+    "department": "Security",
+    "role": "Manager",
+    "skills": [
+      "RAG",
+      "AI",
+      "Cloud"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0195",
+    "name": "Rahul Smith",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Security",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0196",
+    "name": "Priya Reddy",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "Security",
+      "Cloud",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0197",
+    "name": "Rahul Gupta",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "SQL",
+      "Machine Learning"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0198",
+    "name": "Sophia Sharma",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "RAG",
+      "Cloud",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0199",
+    "name": "Arjun Patel",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Cloud",
+      "Security",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0200",
+    "name": "Rahul Johnson",
+    "department": "HR",
+    "role": "Consultant",
+    "skills": [
+      "Salesforce",
+      "Project Management",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0201",
+    "name": "Vihaan Johnson",
+    "department": "Finance",
+    "role": "Consultant",
+    "skills": [
+      "RAG",
+      "Machine Learning",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0202",
+    "name": "Rahul Kumar",
+    "department": "HR",
+    "role": "Consultant",
+    "skills": [
+      "Networking",
+      "Python",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0203",
+    "name": "Ananya Gupta",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "RAG",
+      "Project Management",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0204",
+    "name": "Karan Singh",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "Security",
+      "RAG",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0205",
+    "name": "Ananya Sharma",
+    "department": "HR",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "Cloud",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0206",
+    "name": "Vihaan Patel",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "Python",
+      "Security",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0207",
+    "name": "Ishaan Johnson",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "AI",
+      "Project Management",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0208",
+    "name": "Riya Sharma",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "SQL",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0209",
+    "name": "Priya Kumar",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Networking",
+      "SQL",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0210",
+    "name": "Arjun Singh",
+    "department": "HR",
+    "role": "Consultant",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0211",
+    "name": "Ishaan Gupta",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "SQL",
+      "Salesforce",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0212",
+    "name": "Priya Singh",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "Networking",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0213",
+    "name": "Oliver Sharma",
+    "department": "Security",
+    "role": "Manager",
+    "skills": [
+      "RAG",
+      "Networking",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0214",
+    "name": "Sophia Mehta",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Machine Learning",
+      "RAG",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0215",
+    "name": "Aarav Johnson",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Salesforce",
+      "RAG"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0216",
+    "name": "Vihaan Patel",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Salesforce",
+      "AI",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0217",
+    "name": "Vihaan Sharma",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Networking",
+      "Salesforce",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0218",
+    "name": "Priya Singh",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "Cloud",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0219",
+    "name": "Sophia Smith",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "Cloud",
+      "Machine Learning",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0220",
+    "name": "Ishaan Gupta",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "SQL",
+      "Project Management",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0221",
+    "name": "Emily Patel",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Salesforce",
+      "Cloud",
+      "Machine Learning"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0222",
+    "name": "Neha Smith",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "Cloud",
+      "AI",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0223",
+    "name": "Neha Reddy",
+    "department": "Finance",
+    "role": "Analyst",
+    "skills": [
+      "Networking",
+      "Security",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0224",
+    "name": "Neha Sharma",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Security",
+      "Machine Learning",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0225",
+    "name": "Daniel Singh",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Security",
+      "Cloud",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0226",
+    "name": "Riya Singh",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Machine Learning",
+      "AI",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0227",
+    "name": "Rahul Smith",
+    "department": "HR",
+    "role": "Director",
+    "skills": [
+      "RAG",
+      "Machine Learning",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0228",
+    "name": "Sophia Smith",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "SQL",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0229",
+    "name": "Ishaan Smith",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Cloud",
+      "Python",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0230",
+    "name": "Ananya Johnson",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "Security",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0231",
+    "name": "Rahul Gupta",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "Security",
+      "Salesforce",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0232",
+    "name": "Ananya Johnson",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "Salesforce",
+      "Networking",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0233",
+    "name": "Riya Smith",
+    "department": "Security",
+    "role": "Manager",
+    "skills": [
+      "Machine Learning",
+      "SQL",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0234",
+    "name": "Oliver Gupta",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Cloud",
+      "Project Management",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0235",
+    "name": "Daniel Kumar",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "Networking",
+      "Machine Learning",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0236",
+    "name": "Ishaan Gupta",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "RAG",
+      "Project Management",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0237",
+    "name": "Arjun Kumar",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Cloud",
+      "AI",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0238",
+    "name": "Arjun Gupta",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "AI",
+      "Machine Learning",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0239",
+    "name": "Emily Sharma",
+    "department": "Security",
+    "role": "Director",
+    "skills": [
+      "Cloud",
+      "Networking",
+      "Machine Learning"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0240",
+    "name": "Emily Kumar",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Python",
+      "SQL",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0241",
+    "name": "Rahul Reddy",
+    "department": "Engineering",
+    "role": "Analyst",
+    "skills": [
+      "Cloud",
+      "SQL",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0242",
+    "name": "Neha Rao",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Machine Learning",
+      "SQL",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0243",
+    "name": "Sophia Johnson",
+    "department": "Finance",
+    "role": "Consultant",
+    "skills": [
+      "AI",
+      "Networking",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0244",
+    "name": "Vihaan Smith",
+    "department": "Finance",
+    "role": "Director",
+    "skills": [
+      "Salesforce",
+      "Python",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0245",
+    "name": "Ishaan Kumar",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "AI",
+      "SQL",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0246",
+    "name": "Vihaan Patel",
+    "department": "Finance",
+    "role": "Consultant",
+    "skills": [
+      "AI",
+      "Python",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0247",
+    "name": "James Kumar",
+    "department": "Finance",
+    "role": "Director",
+    "skills": [
+      "RAG",
+      "Project Management",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0248",
+    "name": "Oliver Johnson",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Networking",
+      "Security",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0249",
+    "name": "Arjun Kumar",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "SQL",
+      "Networking",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0250",
+    "name": "Sophia Mehta",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "AI",
+      "Cloud",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0251",
+    "name": "James Sharma",
+    "department": "Security",
+    "role": "Developer",
+    "skills": [
+      "Machine Learning",
+      "Networking",
+      "Python"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0252",
+    "name": "Priya Rao",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Security",
+      "Cloud",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0253",
+    "name": "Emily Patel",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0254",
+    "name": "Daniel Patel",
+    "department": "HR",
+    "role": "Manager",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0255",
+    "name": "Vihaan Smith",
+    "department": "Finance",
+    "role": "Developer",
+    "skills": [
+      "Networking",
+      "SQL",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0256",
+    "name": "Ishaan Gupta",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "Python",
+      "Project Management",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0257",
+    "name": "Arjun Singh",
+    "department": "Security",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "SQL",
+      "Cloud"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0258",
+    "name": "Oliver Rao",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "RAG",
+      "Security",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0259",
+    "name": "Karan Rao",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "SQL",
+      "AI",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0260",
+    "name": "Neha Singh",
+    "department": "Security",
+    "role": "Architect",
+    "skills": [
+      "Networking",
+      "Security",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0261",
+    "name": "Oliver Mehta",
+    "department": "Support",
+    "role": "Manager",
+    "skills": [
+      "AI",
+      "Cloud",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0262",
+    "name": "Neha Sharma",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "Salesforce",
+      "RAG",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0263",
+    "name": "Emily Kumar",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Python",
+      "Cloud",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0264",
+    "name": "Rahul Sharma",
+    "department": "HR",
+    "role": "Architect",
+    "skills": [
+      "Python",
+      "RAG",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0265",
+    "name": "Aarav Gupta",
+    "department": "Security",
+    "role": "Consultant",
+    "skills": [
+      "Project Management",
+      "Security",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0266",
+    "name": "Sophia Reddy",
+    "department": "Support",
+    "role": "Consultant",
+    "skills": [
+      "Python",
+      "Networking",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0267",
+    "name": "Arjun Singh",
+    "department": "HR",
+    "role": "Analyst",
+    "skills": [
+      "Salesforce",
+      "Machine Learning",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0268",
+    "name": "Rahul Kumar",
+    "department": "Security",
+    "role": "Director",
+    "skills": [
+      "Networking",
+      "Salesforce",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0269",
+    "name": "Sophia Rao",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Networking",
+      "SQL",
+      "Salesforce"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0270",
+    "name": "Priya Mehta",
+    "department": "HR",
+    "role": "Director",
+    "skills": [
+      "Networking",
+      "Security",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0271",
+    "name": "Arjun Patel",
+    "department": "HR",
+    "role": "Architect",
+    "skills": [
+      "Salesforce",
+      "SQL",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0272",
+    "name": "James Singh",
+    "department": "Support",
+    "role": "Architect",
+    "skills": [
+      "AI",
+      "Machine Learning",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0273",
+    "name": "Rahul Gupta",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Cloud",
+      "Networking",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0274",
+    "name": "Arjun Gupta",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "Networking",
+      "Cloud",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0275",
+    "name": "Ananya Rao",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "RAG",
+      "SQL",
+      "AI"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0276",
+    "name": "Rahul Kumar",
+    "department": "Engineering",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "Python",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0277",
+    "name": "Karan Smith",
+    "department": "Sales",
+    "role": "Analyst",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0278",
+    "name": "James Sharma",
+    "department": "HR",
+    "role": "Architect",
+    "skills": [
+      "Project Management",
+      "Machine Learning",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0279",
+    "name": "Arjun Mehta",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Networking",
+      "Security",
+      "Machine Learning"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0280",
+    "name": "Sophia Rao",
+    "department": "Support",
+    "role": "Analyst",
+    "skills": [
+      "Machine Learning",
+      "AI",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0281",
+    "name": "Karan Johnson",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "Machine Learning",
+      "Salesforce",
+      "RAG"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0282",
+    "name": "Emily Mehta",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0283",
+    "name": "Sophia Rao",
+    "department": "Sales",
+    "role": "Analyst",
+    "skills": [
+      "Cloud",
+      "Networking",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0284",
+    "name": "Priya Reddy",
+    "department": "Sales",
+    "role": "Director",
+    "skills": [
+      "Salesforce",
+      "RAG",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0285",
+    "name": "Aarav Kumar",
+    "department": "Engineering",
+    "role": "Director",
+    "skills": [
+      "AI",
+      "Cloud",
+      "SQL"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0286",
+    "name": "Rahul Sharma",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "Project Management",
+      "Cloud",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0287",
+    "name": "Arjun Rao",
+    "department": "Support",
+    "role": "Director",
+    "skills": [
+      "Machine Learning",
+      "Cloud",
+      "Python"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0288",
+    "name": "Karan Patel",
+    "department": "Support",
+    "role": "Developer",
+    "skills": [
+      "Salesforce",
+      "Cloud",
+      "AI"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0289",
+    "name": "Arjun Mehta",
+    "department": "HR",
+    "role": "Developer",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Salesforce"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0290",
+    "name": "Emily Sharma",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "AI",
+      "Cloud",
+      "Networking"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0291",
+    "name": "Priya Johnson",
+    "department": "Finance",
+    "role": "Architect",
+    "skills": [
+      "RAG",
+      "Networking",
+      "Machine Learning"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0292",
+    "name": "Arjun Reddy",
+    "department": "Security",
+    "role": "Analyst",
+    "skills": [
+      "RAG",
+      "Machine Learning",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0293",
+    "name": "Sophia Gupta",
+    "department": "Sales",
+    "role": "Consultant",
+    "skills": [
+      "Project Management",
+      "SQL",
+      "Networking"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0294",
+    "name": "Aarav Smith",
+    "department": "Sales",
+    "role": "Architect",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Project Management"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0295",
+    "name": "Vihaan Kumar",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "Cloud",
+      "AI",
+      "SQL"
+    ],
+    "active": false
+  },
+  {
+    "employee_id": "EMP0296",
+    "name": "Karan Singh",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "Salesforce",
+      "Cloud",
+      "Security"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0297",
+    "name": "Ananya Patel",
+    "department": "Security",
+    "role": "Director",
+    "skills": [
+      "Project Management",
+      "AI",
+      "Cloud"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0298",
+    "name": "Emily Gupta",
+    "department": "Finance",
+    "role": "Manager",
+    "skills": [
+      "RAG",
+      "Salesforce",
+      "Project Management"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0299",
+    "name": "Emily Sharma",
+    "department": "Sales",
+    "role": "Developer",
+    "skills": [
+      "Salesforce",
+      "AI",
+      "RAG"
+    ],
+    "active": true
+  },
+  {
+    "employee_id": "EMP0300",
+    "name": "Arjun Johnson",
+    "department": "Engineering",
+    "role": "Developer",
+    "skills": [
+      "RAG",
+      "Networking",
+      "Salesforce"
+    ],
+    "active": true
+  }
+]

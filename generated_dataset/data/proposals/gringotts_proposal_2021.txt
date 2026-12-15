@@ -1,0 +1,16 @@
+CLIENT: Gringotts Bank
+INDUSTRY: Financial Services
+DOCUMENT TYPE: Historical Proposal
+YEAR: 2021
+
+The proposal focused on security, regulatory compliance,
+and enterprise data protection.
+
+A historical commercial proposal mentioned a 12% discount
+for a three-year contract.
+
+The solution included on-premise data masking.
+
+Financial Services engagements require compliance review.
+This historical discount is not automatically an approved
+discount for a new contract.

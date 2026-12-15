@@ -1,0 +1,20 @@
+CLIENT: Cyberdyne Systems
+INDUSTRY: Telecom
+DOCUMENT TYPE: Historical Pilot Report
+YEAR: 2022
+
+The pilot focused on 5G network slicing and latency monitoring.
+
+A historical proposal mentioned a 12% discount.
+
+MAIN CUSTOMER PAIN POINT:
+Hardware integration took eight weeks, while the customer
+expected the integration to take four weeks.
+
+The customer expressed dissatisfaction with the delay.
+
+Future proposals should address integration timelines
+and provide a realistic implementation plan.
+
+Historical discounts require current pricing validation.
+Telecom pricing requires CFO sign-off.

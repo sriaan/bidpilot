@@ -1,0 +1,16 @@
+CLIENT: Evergreen Group 4279
+CLIENT ID: C004279
+INDUSTRY: Financial Services
+DOCUMENT TYPE: Account Review
+
+This is a synthetic account review for demonstration purposes.
+
+Account status: Prospect
+Annual revenue: 247851902
+
+The account team should review the client's commercial
+requirements, operational risks, service history,
+and current contract status before making commitments.
+
+This document is synthetic demo data and is not a
+real customer agreement.
