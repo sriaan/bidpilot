@@ -1,3 +1,4 @@
+import sys
 import os
 from contextlib import AsyncExitStack
 from dotenv import load_dotenv
@@ -15,21 +16,11 @@ client = genai.Client(
 
 # 5 MCP Servers / 8 Tools
 SERVER_CONFIGS = {
-    "pricing": StdioServerParameters(
-        command="python", args=["mcp_servers/pricing_server.py"]
-    ),
-    "crm": StdioServerParameters(
-        command="python", args=["mcp_servers/crm_server.py"]
-    ),
-    "knowledge": StdioServerParameters(
-        command="python", args=["mcp_servers/knowledge_server.py"]
-    ),
-    "operations": StdioServerParameters(
-        command="python", args=["mcp_servers/operations_server.py"]
-    ),
-    "market_data": StdioServerParameters(
-        command="python", args=["mcp_servers/market_data_server.py"]
-    ),
+    "pricing": StdioServerParameters(command=sys.executable, args=["mcp_servers/pricing_server.py"]),
+    "crm": StdioServerParameters(command=sys.executable, args=["mcp_servers/crm_server.py"]),
+    "knowledge": StdioServerParameters(command=sys.executable, args=["mcp_servers/knowledge_server.py"]),
+    "operations": StdioServerParameters(command=sys.executable, args=["mcp_servers/operations_server.py"]),
+    "market_data": StdioServerParameters(command=sys.executable, args=["mcp_servers/market_data_server.py"]),
 }
 
 

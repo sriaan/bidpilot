@@ -19,6 +19,17 @@ sys.path.append(
     os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 )
 
+# Bridge Streamlit Cloud secrets into environment variables
+# (must happen BEFORE importing the agent, because ui_agent initializes the Gemini client at import time)
+try:
+    if "GEMINI_API_KEY" in st.secrets:
+        os.environ["GEMINI_API_KEY"] = st.secrets["GEMINI_API_KEY"]
+    if "SEC_USER_AGENT" in st.secrets:
+        os.environ["SEC_USER_AGENT"] = st.secrets["SEC_USER_AGENT"]
+except Exception:
+    pass
+
+
 from agent.ui_agent import run_agent_for_ui
 
 
