@@ -1,6 +1,6 @@
 {
   "sec:microsoft corp": {
-    "fetched_at": "2026-12-15T07:25:19+00:00",
+    "fetched_at": "2026-12-15T07:48:00+00:00",
     "data": {
       "found": true,
       "company": "MICROSOFT CORP",
@@ -19,7 +19,7 @@
     }
   },
   "sec:microsoft": {
-    "fetched_at": "2026-12-15T07:25:19+00:00",
+    "fetched_at": "2026-12-15T07:48:00+00:00",
     "data": {
       "found": true,
       "company": "MICROSOFT CORP",
@@ -38,7 +38,7 @@
     }
   },
   "sec:msft": {
-    "fetched_at": "2026-12-15T07:25:19+00:00",
+    "fetched_at": "2026-12-15T07:48:00+00:00",
     "data": {
       "found": true,
       "company": "MICROSOFT CORP",
