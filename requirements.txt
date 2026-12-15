@@ -1,5 +1,5 @@
 streamlit
-google-genai
+google-genai[httpx]
 python-dotenv
-mcp
+mcp>=2.0.0
 chromadb

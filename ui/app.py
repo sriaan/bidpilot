@@ -4,6 +4,8 @@ import sys
 import os
 import html
 
+
+os.environ["GOOGLE_GENAI_HTTP_CLIENT"] = "httpx"
 # ============================================================
 # 1. CONFIGURATION
 # ============================================================

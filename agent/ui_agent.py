@@ -1,6 +1,9 @@
 import os
 import sys
+import asyncio
+from pathlib import Path
 from contextlib import AsyncExitStack
+
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
@@ -9,44 +12,87 @@ from mcp.client.stdio import stdio_client
 
 load_dotenv()
 
-client = genai.Client(
-    api_key=os.environ.get("GEMINI_API_KEY"),
-    http_options=types.HttpOptions(timeout=60000),
-)
+os.environ.setdefault("GOOGLE_GENAI_HTTP_CLIENT", "httpx")
+
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 # 5 MCP Servers / 8 Tools
 SERVER_CONFIGS = {
     "pricing": StdioServerParameters(
-        command=sys.executable, args=["mcp_servers/pricing_server.py"]
+        command=sys.executable,
+        args=[str(BASE_DIR / "mcp_servers" / "pricing_server.py")],
+        stderr_to_stdout=False,
     ),
     "crm": StdioServerParameters(
-        command=sys.executable, args=["mcp_servers/crm_server.py"]
+        command=sys.executable,
+        args=[str(BASE_DIR / "mcp_servers" / "crm_server.py")],
+        stderr_to_stdout=False,
     ),
     "knowledge": StdioServerParameters(
-        command=sys.executable, args=["mcp_servers/knowledge_server.py"]
+        command=sys.executable,
+        args=[str(BASE_DIR / "mcp_servers" / "knowledge_server.py")],
+        stderr_to_stdout=False,
     ),
     "operations": StdioServerParameters(
-        command=sys.executable, args=["mcp_servers/operations_server.py"]
+        command=sys.executable,
+        args=[str(BASE_DIR / "mcp_servers" / "operations_server.py")],
+        stderr_to_stdout=False,
     ),
     "market_data": StdioServerParameters(
-        command=sys.executable, args=["mcp_servers/market_data_server.py"]
+        command=sys.executable,
+        args=[str(BASE_DIR / "mcp_servers" / "market_data_server.py")],
+        stderr_to_stdout=False,
     ),
 }
 
 
+def _unwrap_error(exc: BaseException) -> str:
+    parts = []
+    if hasattr(exc, "exceptions"):
+        for sub in exc.exceptions:
+            parts.append(_unwrap_error(sub))
+    else:
+        parts.append(f"{type(exc).__name__}: {exc}")
+    return " | ".join(parts)
+
+
+def _generate_content_sync(api_key: str, model: str, contents, config):
+    """
+    Synchronous Gemini call executed in a worker thread via asyncio.to_thread.
+    This avoids the Windows Python 3.13 ProactorEventLoop + SSL access violation.
+    """
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(timeout=60000),
+    )
+    return client.models.generate_content(
+        model=model,
+        contents=contents,
+        config=config,
+    )
+
+
 async def run_agent_for_ui(user_prompt: str, history: list = None):
     logs = []
+    api_key = os.environ.get("GEMINI_API_KEY")
+
     async with AsyncExitStack() as exit_stack:
         sessions = {}
         logs.append("🔌 Connecting to MCP servers...")
 
-        for name, params in SERVER_CONFIGS.items():
-            stdio_transport = stdio_client(params)
-            read, write = await exit_stack.enter_async_context(stdio_transport)
-            session = ClientSession(read, write)
-            await exit_stack.enter_async_context(session)
-            await session.initialize()
-            sessions[name] = session
+        try:
+            for name, params in SERVER_CONFIGS.items():
+                stdio_transport = stdio_client(params)
+                read, write = await exit_stack.enter_async_context(stdio_transport)
+                session = ClientSession(read, write)
+                await exit_stack.enter_async_context(session)
+                await session.initialize()
+                sessions[name] = session
+                logs.append(f"✅ Connected: {name}")
+        except BaseException as conn_exc:
+            real = _unwrap_error(conn_exc)
+            logs.append(f"❌ MCP startup failed: {real}")
+            return logs, f"MCP server startup failed: {real}"
 
         try:
             all_tools = []
@@ -105,13 +151,10 @@ CRITICAL GUARDRAILS:
                 ),
             ]
 
-            # Add sanitized prior conversation history
             if history:
                 for msg in history:
                     content = str(msg.get("content", "")).strip()
-                    if not content:
-                        continue
-                    if "I encountered an error" in content:
+                    if not content or "I encountered an error" in content:
                         continue
                     role = "user" if msg.get("role") == "user" else "model"
                     chat_history.append(
@@ -124,13 +167,17 @@ CRITICAL GUARDRAILS:
 
             logs.append("🧠 Sending prompt to Gemini...")
 
-            response = client.models.generate_content(
-                model="gemini-3.5-flash-lite",
-                contents=chat_history,
-                config=types.GenerateContentConfig(tools=gemini_tools),
+            config = types.GenerateContentConfig(tools=gemini_tools)
+
+            # Run sync Gemini call in worker thread
+            response = await asyncio.to_thread(
+                _generate_content_sync,
+                api_key,
+                "gemini-3.5-flash-lite",
+                chat_history,
+                config,
             )
 
-            # Agentic loop with max iterations safety
             max_iterations = 10
             iteration = 0
 
@@ -156,9 +203,7 @@ CRITICAL GUARDRAILS:
                                     tool_name, arguments=tool_args
                                 )
                                 tool_result = result.content[0].text
-                                logs.append(
-                                    f"✅ Tool returned: {tool_result[:250]}..."
-                                )
+                                logs.append(f"✅ Tool returned: {tool_result[:250]}...")
                                 break
                         except Exception as exc:
                             logs.append(f"⚠️ Tool error ({tool_name}): {exc}")
@@ -176,23 +221,31 @@ CRITICAL GUARDRAILS:
                         function_response_parts.append(
                             types.Part.from_function_response(
                                 name=tool_name,
-                                response={"result": f"Tool '{tool_name}' was not found or failed."},
+                                response={"result": f"Tool '{tool_name}' not found or failed."},
                             )
                         )
 
-                # CRITICAL: All function responses from ONE turn go into ONE user Content
                 chat_history.append(
                     types.Content(role="user", parts=function_response_parts)
                 )
 
                 logs.append("🔄 Synthesizing final answer...")
-                response = client.models.generate_content(
-                    model="gemini-3.5-flash-lite",
-                    contents=chat_history,
-                    config=types.GenerateContentConfig(tools=gemini_tools),
+
+                # Run sync Gemini call in worker thread
+                response = await asyncio.to_thread(
+                    _generate_content_sync,
+                    api_key,
+                    "gemini-3.5-flash-lite",
+                    chat_history,
+                    config,
                 )
 
             return logs, response.text
+
+        except BaseException as exc:
+            real = _unwrap_error(exc)
+            logs.append(f"❌ Agent error: {real}")
+            return logs, f"Agent execution failed: {real}"
 
         finally:
             logs.append("🔌 Closing MCP server connections...")
